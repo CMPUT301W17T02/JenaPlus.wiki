@@ -1,11 +1,11 @@
-|Use Cases Moods       | Add Mood
+|Define/Refine Use Cases||
 |:----------------|:---------------
-|Use Case Name| AddMood|
-|Participating Actors|
-|Goal| Add mood|
-|Trigger|
-|Precondition|
-|Postcondition|
+|Use Case Name| EditMood|
+|Participating Actors| Participant
+|Goal| Edit Mood|
+|Trigger|Participant chooses Edit option
+|Precondition|Participant would like to make change 
+|Postcondition|On success, the mood page is updated
 
 
 |Basic Flow|
@@ -19,7 +19,14 @@
 |:----------------|:---------------
 
 
-Moods
+|Define/Refine Use Cases||
+|:----------------|:---------------
+|Use Case Name| DeleteMood|
+|Participating Actors| Participant
+|Goal| Edit Mood|
+|Trigger|Participant chooses to delete mood
+|Precondition|Participant would like to delete mood
+|Postcondition|On success, the mood page is deleted 
 
 US 01.01.01
 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
