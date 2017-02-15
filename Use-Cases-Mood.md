@@ -1,41 +1,64 @@
-|Define/Refine Use Cases||
+|Use Cases I||
 |:----------------|:---------------
 |Use Case Name| EditMood|
 |Participating Actors| Participant
 |Goal| Edit Mood|
 |Trigger|Participant chooses Edit option
-|Precondition|Participant would like to make change 
+|Precondition|Participant would like to make change or edit the details given mood event
 |Postcondition|On success, the mood page is updated
 
 
-|Basic Flow|
+|Basic Flow|EditMood| 
 |:----------------|:---------------
-|1
-|2
-|3
+|1|Participant long clicks on the given mood event
+|2|Participant clicks on the Edit option
+|3|The given mood event displayed
+|4|Participant chooses which field to edit 
+|5|Participant saves and update the mood event
+|6|Participant is back to the main page
 
 
 |Exceptions
 |:----------------|:---------------
 
 
-|Define/Refine Use Cases||
+|Use Cases II||
 |:----------------|:---------------
 |Use Case Name| DeleteMood|
 |Participating Actors| Participant
 |Goal| Edit Mood|
-|Trigger|Participant chooses to delete mood
+|Trigger|Participant chooses to delete given the mood event
 |Precondition|Participant would like to delete mood
 |Postcondition|On success, the mood page is deleted 
 
-|Define/Refine Use Cases||
+|Basic Flow|DeleteMood| 
+|:----------------|:---------------
+|1|Participant long clicks on the given mood event
+|2|Participant clicks on the Delete option
+|3|The given mood event is deleted and removed from the main page
+
+
+|Exceptions
+|:----------------|:---------------
+
+|Use Cases III||
 |:----------------|:---------------
 |Use Case Name| ViewMood|
 |Participating Actors| Participant
 |Goal| View Mood|
-|Trigger|Participant chooses to view mood that has been added
+|Trigger|Participant chooses to view mood that has been added and all its available details
 |Precondition|Participant would like to view mood
 |Postcondition|On success, the mood page is displayed
+
+|Basic Flow|ViewMood| 
+|:----------------|:---------------
+|1|Participant clicks on the Mood event 
+|2|The given mood event is displayed showing all the details that the participant has added
+
+
+|Exceptions
+|:----------------|:---------------
+
 US 01.01.01
 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
 
@@ -45,11 +68,6 @@ As a participant, I want the emotional states to include at least: anger, confus
 US 01.03.01
 As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
 
-US 01.04.01
-As a participant, I want to view a given mood event and all its available details.
 
-US 01.05.01
-As a participant, I want to edit the details of a given mood event of mine.
 
-US 01.06.01
-As a participant, I want to delete a given mood event of mine.
+
