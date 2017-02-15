@@ -22,9 +22,9 @@
 |Open Issues|  
 
 
-| Use Case 2       | See map of mood events from filtered list           
+| Use Case 2       | See map of mood events from personal filtered list           
 | -------------:|:-------------
-| Use Case Name| _**viewMapFilteredList**_
+| Use Case Name| _**viewMapPersonalFilteredList**_
 | Participating Actors| Participant (primary)  
 | Goal|View a map of mood events from filtered mood history list
 | Trigger|Participant chooses the filter option
@@ -32,17 +32,40 @@
 |Postcondition|On success, mood list and small visual of map under each mood is displayed
 | **Basic Flow**           
 | 1| Participant chooses filter option
-| 2| Participant chooses sub-filter option
-| 3| System displays list of moods with visual of map
+| 2| Participant submits filter keywords
+| 3| System displays list of moods along with username and emotional states with visual of map
 |**Exceptions**
 | 3| If no moods have a location
 |3.1| System displays moods without the visual of the map
 |Qualities|
-|Constraints|Must have internet connectivity
+|Constraints|
 |Includes|
 |Related Artifacts|
 |Notes|
 |Open Issues|  
+
+| Use Case 3       | See map of mood events from followers filtered list           
+| -------------:|:-------------
+| Use Case Name| _**viewMapFollowersFilteredList**_
+| Participating Actors| Participant (primary)  
+| Goal|View a map of mood events from filtered mood history list
+| Trigger|Participant chooses the filter option
+|Precondition|There must be previous moods that have locations
+|Postcondition|On success, mood list and small visual of map under each mood is displayed
+| **Basic Flow**           
+| 1| Participant chooses filter option
+| 2| Participant submits filter keywords
+| 3| System displays list of moods along with username and emotional states with visual of map
+|**Exceptions**
+| 3| If no moods have a location
+|3.1| System displays moods without the visual of the map
+|Qualities|
+|Constraints|
+|Includes|
+|Related Artifacts|
+|Notes|
+|Open Issues|  
+
 
 
     
