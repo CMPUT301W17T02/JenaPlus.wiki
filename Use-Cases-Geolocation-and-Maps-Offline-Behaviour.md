@@ -38,7 +38,7 @@
 | 3| If no moods have a location
 |3.1| System displays moods without the visual of the map
 |Qualities|
-|Constraints|
+|Constraints| Use filtered results
 |Includes|
 |Related Artifacts|
 |Notes|
@@ -60,7 +60,7 @@
 | 3| If no moods have a location
 |3.1| System displays moods without the visual of the map
 |Qualities|
-|Constraints|
+|Constraints|Use filtered results
 |Includes|
 |Related Artifacts|
 |Notes|
