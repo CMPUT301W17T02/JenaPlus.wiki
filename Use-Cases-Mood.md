@@ -1,5 +1,14 @@
 |Use Cases I||
 |:----------------|:---------------
+|Use Case Name| AddMood|
+|Participating Actors| Participant
+|Goal| Add Mood|
+|Trigger|Participant chooses to Add their current mood
+|Precondition|Participant would like to add a new mood event, based on the current mood 
+|Postcondition|On success, the new mood event is created and displayed on top of the main page
+
+|Use Cases II||
+|:----------------|:---------------
 |Use Case Name| EditMood|
 |Participating Actors| Participant
 |Goal| Edit Mood|
@@ -22,7 +31,7 @@
 |:----------------|:---------------
 
 
-|Use Cases II||
+|Use Cases III||
 |:----------------|:---------------
 |Use Case Name| DeleteMood|
 |Participating Actors| Participant
@@ -37,11 +46,7 @@
 |2|Participant clicks on the Delete option
 |3|The given mood event is deleted and removed from the main page
 
-
-|Exceptions
-|:----------------|:---------------
-
-|Use Cases III||
+|Use Cases IV||
 |:----------------|:---------------
 |Use Case Name| ViewMood|
 |Participating Actors| Participant
