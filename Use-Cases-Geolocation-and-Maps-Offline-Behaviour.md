@@ -66,6 +66,27 @@
 |Notes|
 |Open Issues|  
 
+| Use Case 4 | View map of most recent mood of every participant w/in 5 km         
+| -------------:|:-------------
+| Use Case Name| _**viewMapEveryParticipant5km**_
+| Participating Actors| Participant (primary)  
+| Goal|View a map of most recent mood of every participant (showing emotional state) if event has location and w/in 5 km
+| Trigger|Participant chooses the filter option
+|Precondition|Participant must have internet connectivity
+|Postcondition|On success, map of participants who are 5 km of current location displayed
+| **Basic Flow**           
+| 1| Participant chooses who's near me option
+| 2| System displays visual of map of participants (showing most recent emotional state) who are 5 km of current location
+|**Exceptions**
+|1| If don't have internet connectivity
+|1.1| Display error message
+|1.2| Proceed without without showing map
+|Qualities|
+|Constraints|
+|Includes|
+|Related Artifacts|
+|Notes|
+|Open Issues|  
 
 
     
