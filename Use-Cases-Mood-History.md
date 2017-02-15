@@ -9,3 +9,16 @@
 
 ### US 04.04.01
 > As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
+
+
+
+| Item        | Description  |       
+| ------------- |:-------------:| 
+| Use Case Name    | ViewHistoryMood|
+| Participating Actors    | Participant      |  
+| Goal | View a sorted list of mood history in reverse chronological order   | 
+| Trigger |  The participant clicks on profile     | 
+| Precondition | The participant wishes to view their mood history list     | 
+| Postcondition | On success, the participant would see their mood history list,       |
+
+
