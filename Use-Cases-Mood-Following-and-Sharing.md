@@ -26,6 +26,7 @@
 
 
 
+
 | US 05.02.01 | As a participant, I want to grant another participant permission to follow my most recent mood event. |
 | :--- | :--- |
 | Use Case Name | **followPermission** |
@@ -47,3 +48,50 @@
 | Notes |  |
 | Open Issues |  |
 
+
+
+
+| US 05.03.01 | As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first). |
+| :--- | :--- |
+| Use Case Name | **viewFollowingMoodList** |
+| Participating Actors | Participant |
+| Goal | View the list of mood events of participants following in reverse chronological order |
+| Trigger | Participant chooses option to view feed  |
+| Precondition | Participant has been granted permission to follow other participants |
+| Postcondition | On success, mood events of participants following displayed in reverse chronological order |
+| **Basic Flow** |  |
+| 1 | Participant chooses option to view feed of mood events of participants following |
+| 2 | System displays list of following participants' mood events |
+| **Exceptions** |  |
+| 2 | Participant not following any other participants |
+| 2.1 | System displays message that participant is not following anybody |
+| Qualities |  |
+| Constraints | Must be granted follow from other participants in order to view mood events |
+| Includes |  |
+| Related Artifacts |  |
+| Notes |  |
+| Open Issues |  |
+
+
+
+
+| US 05.04.01 | As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week. |
+| :--- | :--- |
+| Use Case Name | **viewFollowingMoodList** |
+| Participating Actors | Participant |
+| Goal | View the list of mood events of participants following in reverse chronological order |
+| Trigger | Participant chooses option to view feed  |
+| Precondition | Participant has been granted permission to follow other participants |
+| Postcondition | On success, mood events of participants following displayed in reverse chronological order |
+| **Basic Flow** |  |
+| 1 | Participant chooses option to view feed of mood events of participants following |
+| 2 | System displays list of following participants' mood events |
+| **Exceptions** |  |
+| 2 | Participant not following any other participants |
+| 2.1 | System displays message that participant is not following anybody |
+| Qualities |  |
+| Constraints | Must be granted follow from other participants in order to view mood events |
+| Includes |  |
+| Related Artifacts |  |
+| Notes |  |
+| Open Issues |  |
