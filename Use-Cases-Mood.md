@@ -20,6 +20,14 @@
 |2.1|When internet connection is available, sync changes
 |3|The required emotional states is not selected by the participant
 |3.1|Participant is prompt to select the emotional state or cancel and return to the main page
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+
 
 |Use Cases II||
 |:----------------|:---------------
@@ -33,6 +41,13 @@
 |1|Participant clicks on the Mood event 
 |2|The given mood event is displayed showing all the details that the participant has added
 |**Exceptions**||
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
 
 |Use Cases III||
 |:----------------|:---------------
@@ -52,6 +67,13 @@
 |**Exceptions**||
 |2|Participant is able to edit a mood event while offline
 |2.1|When internet connection is available, sync changes
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
 
 |Use Cases IV||
 |:----------------|:---------------
@@ -68,7 +90,13 @@
 |**Exceptions**||
 |2|Participant is able to delete a mood event while offline
 |2.1|When internet connection is available, sync changes
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
 
 
 
