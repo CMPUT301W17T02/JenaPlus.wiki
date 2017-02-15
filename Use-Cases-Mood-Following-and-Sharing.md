@@ -77,9 +77,9 @@
 
 | US 05.04.01 | As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week. |
 | :--- | :--- |
-| Use Case Name | **viewFollowingRecentList** |
+| Use Case Name | **viewFollowingRecentFilteredList** |
 | Participating Actors | Participant |
-| Goal | View the filtered list of mood events of participants following in reverse chronological order only in the most recent week |
+| Goal | View the filtered list of mood events of participants following only in the most recent week |
 | Trigger | Participant chooses option to filter most recent  |
 | Precondition | There are mood events shared within the most recent week |
 | Postcondition | On success, filtered mood list of participants following displayed |
@@ -89,6 +89,38 @@
 | **Exceptions** |  |
 | 2 | Participant not following any other participants |
 | 2.1 | System displays message that participant is not following anybody |
+| 3 | No mood events exist for the most recent week |
+| 3.1 | System displays message that there are no existing mood events for most recent week |
+| 3.2 | System sends Participant back to filtered options view |
+| Qualities |  |
+| Constraints | Must be granted follow from other participants in order to view mood events |
+| Includes |  |
+| Related Artifacts |  |
+| Notes |  |
+| Open Issues |  |
+
+
+
+
+| US 05.05.01 | As a participant, I want to filter my mood following list to show only mood events with a particular emotional state. |
+| :--- | :--- |
+| Use Case Name | **viewFollowingMoodFilteredList** |
+| Participating Actors | Participant |
+| Goal | View the filtered list of mood events of participants following by chosen emotional state |
+| Trigger | Participant chooses option to filter by emotional state  |
+| Precondition | There are mood events shared within the most recent week |
+| Postcondition | On success, filtered mood list of participants following displayed |
+| **Basic Flow** |  |
+| 1 | Participant chooses option to filter by emotional state |
+| 2 | System displays chart of emotional states |
+| 3 | Participant chooses desired emotional state |
+| 4 | System displays filtered list of following participants' mood events |
+| **Exceptions** |  |
+| 2 | Participant not following any other participants |
+| 2.1 | System displays message that participant is not following anybody |
+| 3 | Specific emotional-state mood events do not exist |
+| 3.1 | System displays message that there are no existing mood events for given emotional state |
+| 3.2 | System prompts user to choose emotional state that have existing mood events |
 | Qualities |  |
 | Constraints | Must be granted follow from other participants in order to view mood events |
 | Includes |  |
