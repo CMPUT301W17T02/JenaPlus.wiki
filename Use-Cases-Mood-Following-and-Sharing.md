@@ -32,7 +32,7 @@
 | Use Case Name | **followPermission** |
 | Participating Actors | Participant |
 | Goal | Accept/deny request from another Participant permission to follow |
-| Trigger | Participant chooses option to accept or deny follow request  |
+| Trigger | Participant chooses option to accept or deny follow request |
 | Precondition | Participant knows whether to grant permission or not to user that sent request |
 | Postcondition | On success, return to previous view with with confirmation message; Participant that sent request is notified of response |
 | **Basic Flow** |  |
@@ -80,7 +80,7 @@
 | Use Case Name | **viewFollowingRecentFilteredList** |
 | Participating Actors | Participant |
 | Goal | View the filtered list of mood events of participants following only in the most recent week |
-| Trigger | Participant chooses option to filter most recent  |
+| Trigger | Participant chooses option to filter most recent |
 | Precondition | There are mood events shared within the most recent week |
 | Postcondition | On success, filtered mood list of participants following displayed |
 | **Basic Flow** |  |
@@ -107,8 +107,8 @@
 | Use Case Name | **viewFollowingMoodFilteredList** |
 | Participating Actors | Participant |
 | Goal | View the filtered list of mood events of participants following by chosen emotional state |
-| Trigger | Participant chooses option to filter by emotional state  |
-| Precondition | There are mood events shared within the most recent week |
+| Trigger | Participant chooses option to filter by emotional state |
+| Precondition | There are mood events shared with particular emotional state |
 | Postcondition | On success, filtered mood list of participants following displayed |
 | **Basic Flow** |  |
 | 1 | Participant chooses option to filter by emotional state |
@@ -118,9 +118,38 @@
 | **Exceptions** |  |
 | 2 | Participant not following any other participants |
 | 2.1 | System displays message that participant is not following anybody |
-| 3 | Specific emotional-state mood events do not exist |
-| 3.1 | System displays message that there are no existing mood events for given emotional state |
-| 3.2 | System prompts user to choose emotional state that have existing mood events |
+| 4 | Specific emotional-state mood events do not exist |
+| 4.1 | System displays message that there are no existing mood events for given emotional state |
+| 4.2 | System prompts user to choose emotional state that have existing mood events |
+| Qualities |  |
+| Constraints | Must be granted follow from other participants in order to view mood events |
+| Includes |  |
+| Related Artifacts |  |
+| Notes |  |
+| Open Issues |  |
+
+
+
+
+| US 05.06.01 | As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word. |
+| :--- | :--- |
+| Use Case Name | **viewFollowingKeyWordFilteredList** |
+| Participating Actors | Participant |
+| Goal | View the filtered list of mood events of participants following that contains entered keyword |
+| Trigger | Participant chooses option to filter by keyword |
+| Precondition | There are mood events shared whose reason why text contains entered keyword |
+| Postcondition | On success, filtered mood list of participants following displayed |
+| **Basic Flow** |  |
+| 1 | Participant chooses option to filter by keyword |
+| 2 | System prompts Participant to enter keyword |
+| 3 | Participant enters desired keyword |
+| 4 | System displays filtered list of following participants' mood events that contain keyword |
+| **Exceptions** |  |
+| 2 | Participant not following any other participants |
+| 2.1 | System displays message that participant is not following anybody |
+| 5 | Keywords does not match with existing mood events |
+| 5.1 | System displays message that there are no existing mood events that contain entered keyword |
+| 5.2 | System prompts user to enter another keyword |
 | Qualities |  |
 | Constraints | Must be granted follow from other participants in order to view mood events |
 | Includes |  |
