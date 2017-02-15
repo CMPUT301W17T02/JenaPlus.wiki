@@ -21,7 +21,7 @@
 |3|The required emotional states is not selected by the participant
 |3.1|Participant is prompt to select the emotional state or cancel and return to the main page
 |Qualities||
-|Constraints||
+|Constraints|Use lists of emoticons to display emotional state|
 |Includes||
 |Extends||
 |Related Artifacts||
@@ -67,8 +67,10 @@
 |**Exceptions**||
 |2|Participant is able to edit a mood event while offline
 |2.1|When internet connection is available, sync changes
+|4|The required emotional states is not selected by the participant
+|4.1|Participant is prompt to select the emotional state or cancel and return to the main page
 |Qualities||
-|Constraints||
+|Constraints|Use lists of emoticons to display emotional state|
 |Includes||
 |Extends||
 |Related Artifacts||
@@ -90,6 +92,30 @@
 |**Exceptions**||
 |2|Participant is able to delete a mood event while offline
 |2.1|When internet connection is available, sync changes
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes||
+|Open Issues||
+
+|Use Cases V||
+|:----------------|:---------------
+|Use Case Name| AdminStoreImages|
+|Participating Actors|System Administrator
+|Goal|Storing all photographic images under 65536 bytes|
+|Trigger|System Administrator tries to store the image
+|Precondition|There is an image to be stored
+|Postcondition|On success, the images are stored
+|**Basic Flow**|| 
+|1|A request to store the selected image 
+|2|System Administrator store the image
+|3|The image is stored
+|**Exceptions**||
+|2|The image being stored is over 65536 bytes
+|2.1|Display error that the image is too large
+|2.2|Attempts to store an image under 65536 bytes
 |Qualities||
 |Constraints||
 |Includes||
