@@ -9,7 +9,7 @@
 |**Basic Flow**|| 
 |1|Participant clicks on the Add mood event button
 |2|Adding mood event page is displayed
-|3|Participant prompts to select emotional states by choosing list of emoticons
+|3|Participant prompts to select emotional state by choosing one mood from list of emoticons
 |4|Participant chooses to express the trigger reason for a mood event in a text box
 |5|Participant chooses to express the reason for a mood event using a photograph
 |6|Participant chooses to specify the social situation for a mood event 
@@ -18,7 +18,8 @@
 |**Exceptions**||
 |2|Participant is able to add a mood event while offline
 |2.1|When internet connection is available, sync changes
-
+|3|The required emotional states is not selected by the participant
+|3.1|Participant is prompt to select the emotional state or cancel to return to the main page
 
 |Use Cases II||
 |:----------------|:---------------
