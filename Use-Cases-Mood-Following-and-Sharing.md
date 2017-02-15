@@ -53,12 +53,12 @@
 
 | US 05.03.01 | As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first). |
 | :--- | :--- |
-| Use Case Name | **viewFollowingMoodList** |
+| Use Case Name | **viewFollowingList** |
 | Participating Actors | Participant |
 | Goal | View the list of mood events of participants following in reverse chronological order |
 | Trigger | Participant chooses option to view feed  |
 | Precondition | Participant has been granted permission to follow other participants |
-| Postcondition | On success, mood events of participants following displayed in reverse chronological order |
+| Postcondition | On success, mood list of participants following displayed |
 | **Basic Flow** |  |
 | 1 | Participant chooses option to view feed of mood events of participants following |
 | 2 | System displays list of following participants' mood events |
@@ -77,15 +77,15 @@
 
 | US 05.04.01 | As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week. |
 | :--- | :--- |
-| Use Case Name | **viewFollowingMoodList** |
+| Use Case Name | **viewFollowingRecentList** |
 | Participating Actors | Participant |
-| Goal | View the list of mood events of participants following in reverse chronological order |
-| Trigger | Participant chooses option to view feed  |
-| Precondition | Participant has been granted permission to follow other participants |
-| Postcondition | On success, mood events of participants following displayed in reverse chronological order |
+| Goal | View the filtered list of mood events of participants following in reverse chronological order only in the most recent week |
+| Trigger | Participant chooses option to filter most recent  |
+| Precondition | There are mood events shared within the most recent week |
+| Postcondition | On success, filtered mood list of participants following displayed |
 | **Basic Flow** |  |
-| 1 | Participant chooses option to view feed of mood events of participants following |
-| 2 | System displays list of following participants' mood events |
+| 1 | Participant chooses option to filter by most recent week |
+| 2 | System displays filtered list of following participants' mood events |
 | **Exceptions** |  |
 | 2 | Participant not following any other participants |
 | 2.1 | System displays message that participant is not following anybody |
