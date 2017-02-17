@@ -31,8 +31,12 @@
 | Searched Participant | A role that is involved in the task for a use case. This participant is a user of the app who is searched for by the primary participant to send a follow request. He or she will receive the said follow request. |
 | Social Situation | An optional requirement for Mood Event. It lets the primary participant choose options of alone, with one other person, with two to several people, or with a crowd. |
 | Swipe Menu | Menu accessed by a swipe to the right on the Main Page. It provides navigation and filtering functionality in the app. It contains the My Profile, Near Me, and Filter options. Please see My Profile and Near Me. |
-| Trigger | A 'reason why' for the Participant's mood that can either be  |
+| System Administrator | User that can manage  |
+| Trigger | A 'reason why' for the Participant's mood that can be a textual description (no more than 20 characters or 3 words) and/or a photograph. Please see Mood Event. |
 | User | See Participant |
 | Username | Unique name that identifies a user's profile; used to search for a user |
 | Use Case | A description of a task that an actor performs with the product to achieve a certain goal. |
 | User Story | A short, structured description of a product requirement that outlines who wants the requirement, what the requirement is, and why the requirement has value. |
+
+
+Please reference [Coursera Client Needs and Software Requirements Glossary](https://eclass.srv.ualberta.ca/pluginfile.php/3369099/mod_resource/content/1/3%20Client%20Needs%20and%20Software%20Requirements%20-%20Glossary.pdf) for additional terms.
