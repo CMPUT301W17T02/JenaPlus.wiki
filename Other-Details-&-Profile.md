@@ -65,5 +65,3 @@
 |Related Use Cases||
 |Related User Stories|US 02.04.01 |
 
-
-
