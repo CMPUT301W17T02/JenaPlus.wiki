@@ -123,3 +123,160 @@
 |Related Artifacts||
 |Notes|[US 02.03.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Open Issues||
+
+**AddMood**
+
+|Use Case #|**6**
+| -------------        |:-------------|
+|Use Case Name         | **AddMoodText**|
+|Participating Actors  | Participant |
+|Goal                  | Add a new mood  |
+|Trigger               |Participant chooses the Add option|
+|Precondition          |Participant knows what mood to choose|
+| Postcondition          |On success, new mood stored|
+|Basic Flow|1.Participant choose a mood
+           |2.Participant enter reason using textual explanation|
+           |3.Participant choose a photograph|
+           |4.Participant specify the social situation|
+           |5.Participant attach his current location |
+           |5.Participant confirm what entered |
+           |5.System save and upload to server  |
+|Expections|1.Participant did not choose mood
+           |2.Application lost connection to the server
+           |3.System fails to upload to server
+|Related Use Cases||
+|Related User Stories|[US 01.01.01, US 02.01.01, US 02.02.01,02.04.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
+
+
+|Use Case #|**7**
+| -------------        |:-------------|
+|Use Case Name         | **selectPhoto**|
+|Participating Actors  | Participant, Administrator |
+|Goal                  | Select a photo  |
+|Trigger               |Participant chooses the Photo option|
+|Precondition          |Participant wants to add a photo to describe the reason why they choose a mood |
+|Postcondition         |On success, a photo added to a mood event|
+|Basic Flow|1.Participant click photo button
+           |2.System loads local photo library |
+           |3.Participant select a photograph|
+           |4.Participant confirm what selected |
+           |5.System save and upload the photo selected  |
+           |6.System close local photo library |
+|Expections|1.System fails to open local photo library
+           |2.Administrator finds photo is larger than 65536 bytes|
+           |3.Application lost connection to the server
+           |4.System fails to upload to server
+           |5.System fails to close local photo library
+|Related Use Cases||
+|Related User Stories|[US 02.02.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
+
+|Use Case #|**8**
+| -------------        |:-------------|
+|Use Case Name         | **selectSituation**|
+|Participating Actors  | Participant|
+|Goal                  | Select a social situation  |
+|Trigger               |Participant chooses a social situation|
+|Precondition          |Participant click Situation button |
+|Postcondition         |On success, a social situation to a mood event|
+|Basic Flow|1.Participant choose a situation
+           |4.Participant confirm what selected |
+           |5.System save and upload the situation selected  |
+|Expections|3.Application lost connection to the server
+           |4.System fails to upload to server
+|Related Use Cases||
+|Related User Stories|[US 02.04.01 ](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
+
+|Use Case #|**9**
+| -------------        |:-------------|
+
+
+|Use Case #|**10**      
+| :------------- |:-------------| 
+| Use Case Name    | **ViewHistoryMood**|
+| Participating Actors    | Participant      |  
+| Goal | View a sorted list of mood history in reverse chronological order   | 
+| Trigger |  The participant chooses option to view own mood history list     | 
+| Precondition | The participant wishes to view their mood history list     | 
+| Postcondition | On success, the participant would see their mood history list       |
+| **Basic Flow** |  |
+| 1 | Participant chooses option to view his/her own list of mood events |
+| 2 | System displays list of participant's mood history list |
+| **Exceptions** |  |
+| 1 | The Participant's mood history list is empty |
+| 1.1 | System displays message that there are no Mood Events to display |
+| Qualities |  |
+| Constraints |  |
+| Includes |  |
+| Related Artifacts |  |
+| Notes | [US 04.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories) |
+| Open Issues |  |
+
+|Use Case #|**11**        
+| :------------- |:-------------| 
+| Use Case Name    | **ViewHistoryRecentFiltered** |
+| Participating Actors    | Participant      |  
+| Goal | View a sorted list of mood history in reverse chronological order, filtered to only show events that occurred in the most recent week  | 
+| Trigger |  The participant chooses option to filter most recent      | 
+| Precondition | The participant wishes to view their mood history list and Participant is viewing own history list     | 
+| Postcondition | On success, the participant would see their mood history list, filtered to show only events that occured in the most recent week       |
+| **Basic Flow** |  |
+| 1 | Participant chooses option to filter by most recent week |
+| 2 | System displays filtered list of participant's history list mood events |
+| **Exceptions** |  |
+| 2 | No mood events exist for the most recent week |
+| 2.1 | System displays message that there are no existing mood events for most recent week |
+| 3.2 | System sends Participant back to filtered options view |
+| Qualities |  |
+| Constraints |  |
+| Includes |  |
+| Related Artifacts |  |
+| Notes | [US 04.02.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories) |
+| Open Issues |  |
+
+|Use Case #|**12** 
+| :--- | :--- |
+| Use Case Name | **viewHistoryMoodFiltered** |
+| Participating Actors | Participant |
+| Goal | View a sorted list of mood history in reverse chronological order, filtered to chosen emotional state |
+| Trigger | Participant chooses option to filter by emotional state |
+| Precondition | There are mood events shared with particular emotional state and Participant is viewing own history list |
+| Postcondition | On success, the participant would see their mood history list, filtered to show only events that are given the desired emotional state |
+| **Basic Flow** |  |
+| 1 | Participant chooses option to filter by emotional state |
+| 2 | System displays chart of emotional states |
+| 3 | Participant chooses desired emotional state |
+| 4 | System displays filtered list of participants history list mood events |
+| **Exceptions** |  |
+| 3 | Specific emotional-state mood events do not exist |
+| 3.1 | System displays message that there are no existing mood events for given emotional state |
+| 3.2 | System prompts user to choose emotional state that have existing mood events |
+| Qualities |  |
+| Constraints |  |
+| Includes |  |
+| Related Artifacts |  |
+| Notes | [US 04.03.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories) |
+| Open Issues |  |
+
+|Use Case #|**13** 
+| :--- | :--- |
+| Use Case Name | **viewHistoryTextFiltered** |
+| Participating Actors | Participant |
+| Goal | View a sorted list of mood history in reverse chronological order, filtered to show events that contain keyword entered by user |
+| Trigger | Participant chooses option to filter by text |
+| Precondition | There are mood events shared with whose reason why text contains entered keyword and Participant is viewing own history list |
+| Postcondition | On success, the participant would see their mood history list, filtered to show only events that are given the desired emotional state |
+| **Basic Flow** |  |
+| 1 | Participant chooses option to filter by keyword |
+| 2 | System prompts Participant to enter keyword |
+| 3 | Participant enters desired keyword |
+| 4 | System displays filtered list of participant's history list of mood events that contain keyword |
+| **Exceptions** |  |
+| 4 | Keywords does not match with existing mood events |
+| 4.1 | System displays message that there are no existing mood events that contain entered keyword |
+| 4.2 | System prompts user to enter another keyword |
+| Qualities |  |
+| Constraints |  |
+| Includes |  |
+| Related Artifacts |  |
+| Notes | [US 04.04.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories) |
+| Open Issues |  |
