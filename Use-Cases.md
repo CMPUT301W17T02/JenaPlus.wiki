@@ -1,8 +1,5 @@
-|US 01.01.01 |As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
-|:----------------|:---------------
-|US 01.02.01|As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.
-|US 01.03.01|As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
 |Use Case #| **1**
+|:----------------|:---------------
 |Use Case Name| **AddMood**|
 |Participating Actors| Participant
 |Goal| Add Mood|
@@ -28,13 +25,11 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes||
+|Notes|[US 01.01.01,US 01.02.01,US 01.03.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Open Issues||
 
-
-|US 01.04.01|As a participant, I want to view a given mood event and all its available details.|
-|:----------------|:---------------
 |Use Case #| **2**
+|:----------------|:---------------
 |Use Case Name| **ViewMood**|
 |Participating Actors| Participant
 |Goal| View Mood|
@@ -50,7 +45,7 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes||
+|Notes|[US 01.04.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Open Issues||
 
 |US 01.05.01|As a participant, I want to edit the details of a given mood event of mine.|
@@ -79,12 +74,11 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes||
+|Notes|[US 01.05.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Open Issues||
 
-|US 01.06.01|As a participant, I want to delete a given mood event of mine.|
-|:----------------|:---------------
 |Use Case #|**4**
+|:----------------|:---------------
 |Use Case Name| **DeleteMood**|
 |Participating Actors| Participant
 |Goal| Delete Mood|
@@ -103,10 +97,10 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes||
+|Notes|[US 01.06.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Open Issues||
 
-|Use Cases V||
+|Use Case #|**5**
 |:----------------|:---------------
 |Use Case Name| AdminStoreImages|
 |Participating Actors|System Administrator
@@ -127,7 +121,5 @@
 |Includes||
 |Extends||
 |Related Artifacts||
-|Notes||
+|Notes|[US 02.03.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Open Issues||
-
-
