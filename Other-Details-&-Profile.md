@@ -1,7 +1,7 @@
 **AddMood**
 
 | Item                 | Description|
-| -------------        |:-------------:|
+| -------------        |:-------------|
 |Use Case Name         | AddMood|
 |Participating Actors  | Participant |
 |Goal                  | Add a new mood  |
@@ -25,7 +25,7 @@
 **selectPhoto**
 
 | Item                 | Description|
-| -------------        |:-------------:|
+| -------------        |:-------------|
 |Use Case Name         | selectPhoto|
 |Participating Actors  | Participant, Administrator |
 |Goal                  | Select a photo  |
@@ -50,7 +50,7 @@
 **selectSituation**
 
 | Item                 | Description|
-| -------------        |:-------------:|
+| -------------        |:-------------|
 |Use Case Name         | selectSituation|
 |Participating Actors  | Participant|
 |Goal                  | Select a social situation  |
