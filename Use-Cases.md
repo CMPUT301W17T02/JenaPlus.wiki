@@ -22,10 +22,10 @@
 |3.1|Participant is prompt to select the emotional state or cancel and return to the main page
 |Qualities||
 |Constraints|Use lists of emoticons to display emotional state|
-|Includes||
+|Includes|[US 07.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Extends||
 |Related Artifacts||
-|Notes|[US 01.01.01,US 01.02.01,US 01.03.01,US 07.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
+|Notes|[US 01.01.01,US 01.02.01,US 01.03.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Open Issues||
 
 |Use Case #| **2**
@@ -71,7 +71,7 @@
 |4.1|Participant is prompt to select the emotional state or cancel and return to the main page
 |Qualities||
 |Constraints|Use lists of emoticons to display emotional state|
-|Includes||
+|Includes|[US 07.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Extends||
 |Related Artifacts||
 |Notes|[US 01.05.01,US 07.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
@@ -94,7 +94,7 @@
 |2.1|When internet connection is available, sync changes
 |Qualities||
 |Constraints||
-|Includes||
+|Includes|[US 07.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Extends||
 |Related Artifacts||
 |Notes|[US 01.06.01,US 07.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
