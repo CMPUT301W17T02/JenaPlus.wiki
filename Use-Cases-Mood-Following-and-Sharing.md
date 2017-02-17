@@ -60,7 +60,7 @@
 | Precondition | Participant has been granted permission to follow other participants |
 | Postcondition | On success, mood list of participants following displayed |
 | **Basic Flow** |  |
-| 1 | Participant chooses option to view feed of mood events of participants following |
+| 1 | Participant chooses option to view list of mood events of participants following |
 | 2 | System displays list of following participants' mood events |
 | **Exceptions** |  |
 | 2 | Participant not following any other participants |
@@ -81,7 +81,7 @@
 | Participating Actors | Participant |
 | Goal | View the filtered list of mood events of participants following only in the most recent week |
 | Trigger | Participant chooses option to filter most recent |
-| Precondition | There are mood events shared within the most recent week |
+| Precondition | There are mood events shared within the most recent week and Participant is viewing Following List |
 | Postcondition | On success, filtered mood list of participants following displayed |
 | **Basic Flow** |  |
 | 1 | Participant chooses option to filter by most recent week |
@@ -108,7 +108,7 @@
 | Participating Actors | Participant |
 | Goal | View the filtered list of mood events of participants following by chosen emotional state |
 | Trigger | Participant chooses option to filter by emotional state |
-| Precondition | There are mood events shared with particular emotional state |
+| Precondition | There are mood events shared with particular emotional state and Participant is viewing Following List |
 | Postcondition | On success, filtered mood list of participants following displayed |
 | **Basic Flow** |  |
 | 1 | Participant chooses option to filter by emotional state |
@@ -136,8 +136,8 @@
 | Use Case Name | **viewFollowingKeyWordFilteredList** |
 | Participating Actors | Participant |
 | Goal | View the filtered list of mood events of participants following that contains entered keyword |
-| Trigger | Participant chooses option to filter by keyword |
-| Precondition | There are mood events shared whose reason why text contains entered keyword |
+| Trigger | Participant chooses option to filter by keyword  |
+| Precondition | There are mood events shared whose reason why text contains entered keyword and Participant is viewing Following List |
 | Postcondition | On success, filtered mood list of participants following displayed |
 | **Basic Flow** |  |
 | 1 | Participant chooses option to filter by keyword |
