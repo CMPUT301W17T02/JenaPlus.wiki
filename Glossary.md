@@ -1,6 +1,7 @@
 | Word | Definition |
 | :--- | :--- |
 | Actor | See Participating Actor |
+| Android Studio | Software used for developing and testing Android mobile applications. |
 | Add Event | Let's the Participant add a Mood Event. Please see Mood Event. | 
 | App | Refers to this app, Mood+. It allows a Participant to post, track, and share their moods. Participants may view, edit, and create their own Mood Events as well as see other users' and follow their most recent Mood Event. Please see Mood Event and Participant. |
 | Date | Required detail of a Mood Event. It can be edited at a later date. |
@@ -11,13 +12,15 @@
 | Edit Event | Activity that lets the Participant view a Mood Event and all of its details upon selecting it. A drop down menu on the top-right will allow the Participant to Edit/Delete the Mood Event. Please see Drop down. |
 | Emoticon | Visual symbol representation of an emotional state. It will appear on the Mood Event on the Mood History and Following Mood lists. It is also the symbol on the map that marks the location of a Mood Event. Each emoticon has a corresponding color. |
 | Emotional State | A participant's mood represented as an emoticon and color. Includes anger, confusion, disgust, fear, happiness, sadness, shame, and surprise. Each emotional state is associated with a unique color and emoticon that corresponds to it. |
+| Emulator | Used for running the app; virtual environment created by Android Studio to run the app. |
 | Filter | Option in the swipe menu that allows the user to filter Mood Event entries on the lists. Please see List. |
 | Filtered List | Refers to a list view that has had filters applied to it. Please see Filter. |
 | Follow Request | A request for permission sent by another participant in order to be granted access to view a participant's (primary) most recent Mood Event |
 | Following Mood List | A list of the most recent Mood Events of the users the participant is following, sorted in reverse chronological order (most recent first) |
 | List | Refers to the Mood History list or the Mood Following list. |
-| Main Page | This view shows both the Mood History and Mood Following List. The tab bar allows the Participant to switch between the two lists, an Add Event button to add an event, and a Search button. Please see List, Add Event, and Search.  |
+| Main Page | This view shows both the Mood History and Mood Following List. The tab bar allows the Participant to switch between the two lists, an Add Event button to add an event, and a Search button. Please see List, Add Event, and Search. |
 | Map | Activity that shows a map and a location of Mood Events. Option to view this page will only appear on Filtered Lists. It will show a location of the filtered Mood Events on a map, represented by the emoticon associated with the Mood Event. Please see Filtered List and Near Me for more details. |
+| Location | Optional detail for the Mood Event. Allows the Participant to add his/her current location. |
 | Mood | See Emotional State |
 | Mood Event | An entry made by the participant that is a required log of a date and time the post was created as well as a required emotional state, optional trigger, and optional social situation. Other additional details include attaching optional images and optional location to the mood event. | 
 | Mood History List | A list of the participant's own Mood Events, arranged in reverse chronological order (most recent coming first). |
@@ -28,10 +31,12 @@
 | Pre-condition | Some condition that needs to occur or exist before the flow of a use case can occur. |
 | Primary Participant | See Participant |
 | Search | Functionality within the app that allows a primary participant to find a user through entering a username in a search field. |
+| Search Field | See Text Field |
 | Searched Participant | A role that is involved in the task for a use case. This participant is a user of the app who is searched for by the primary participant to send a follow request. He or she will receive the said follow request. |
 | Social Situation | An optional requirement for Mood Event. It lets the primary participant choose options of alone, with one other person, with two to several people, or with a crowd. |
 | Swipe Menu | Menu accessed by a swipe to the right on the Main Page. It provides navigation and filtering functionality in the app. It contains the My Profile, Near Me, and Filter options. Please see My Profile and Near Me. |
-| System Administrator | User that can manage  |
+| System Administrator | User that can manage user information and Mood Event details (storage for each photographic image to be under 65536 bytes). |
+| Text Field | Box where Participant can input text. |
 | Trigger | A 'reason why' for the Participant's mood that can be a textual description (no more than 20 characters or 3 words) and/or a photograph. Please see Mood Event. |
 | User | See Participant |
 | Username | Unique name that identifies a user's profile; used to search for a user |
