@@ -60,8 +60,28 @@
 |Basic Flow|1.Participant choose a situation
            |4.Participant confirm what selected |
            |5.System save and upload the situation selected  |
-|Expections|3.Application lost connection to the server
-           |4.System fails to upload to server
+|Expections|1.Application lost connection to the server
+           |2.System fails to upload to server
 |Related Use Cases||
 |Related User Stories|US 02.04.01 |
 
+**Login**
+
+| Item                 | Description|
+| -------------        |:-------------|
+|Use Case Name         | Login|
+|Participating Actors  | Participant|
+|Goal                  | Log in Mood+  |
+|Trigger               |Participant open Mood+ |
+|Precondition          |Participant does not log in yet|
+|Postcondition         |On success, participant login Mood+|
+|Basic Flow|1.Participant open Mood+
+           |4.Participant enter a user name |
+           |5.System upload username  |
+           |4.System check if username already exist |
+           |5.Participant login
+|Expections|1.Participant enter a username does not exist then system create a new username and login 
+           |2.Application lost connection to the server
+           |3.System fails to upload to server
+|Related Use Cases||
+|Related User Stories|US 03.01.01 |
