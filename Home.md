@@ -1,5 +1,4 @@
-Welcome to the JenaPlus wiki!
-
+![](https://github.com/CMPUT301W17T02/JenaPlus/blob/master/doc/logo.png)
 
 ## Authors:
 * Julienne Belardo
