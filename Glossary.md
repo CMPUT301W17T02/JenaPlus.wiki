@@ -52,3 +52,10 @@
 
 
 Please reference [Coursera Client Needs and Software Requirements Glossary](https://eclass.srv.ualberta.ca/pluginfile.php/3369099/mod_resource/content/1/3%20Client%20Needs%20and%20Software%20Requirements%20-%20Glossary.pdf) for additional terms.
+
+Competitive products 
+Twitter: https://twitter.com/
+Facebook: https://www.facebook.com/
+Instagram: https://www.instagram.com/
+T2 Mood Tracker: http://t2health.dcoe.mil/apps/t2-mood-tracker
+Diaro: http://www.diaroapp.com/
