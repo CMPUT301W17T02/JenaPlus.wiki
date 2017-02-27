@@ -48,9 +48,8 @@
 |Notes|[US 01.04.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Open Issues||
 
-|US 01.05.01|As a participant, I want to edit the details of a given mood event of mine.|
-|:----------------|:---------------
 |Use Case #| **3**|
+|:----------------|:---------------
 |Use Case Name| **EditMood**|
 |Participating Actors| Participant
 |Goal| Edit Mood|
@@ -102,7 +101,7 @@
 
 |Use Case #|**5**
 |:----------------|:---------------
-|Use Case Name| AdminStoreImages|
+|Use Case Name| **AdminStoreImages**|
 |Participating Actors|System Administrator
 |Goal|Storing all photographic images under 65536 bytes|
 |Trigger|System Administrator tries to store the image
@@ -123,8 +122,6 @@
 |Related Artifacts||
 |Notes|[US 02.03.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
 |Open Issues||
-
-**AddMood**
 
 |Use Case #|**6**
 |:-------------        |:-------------|
