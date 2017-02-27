@@ -127,7 +127,7 @@
 **AddMood**
 
 |Use Case #|**6**
-| -------------        |:-------------|
+|:-------------        |:-------------|
 |Use Case Name         | **AddMoodText**|
 |Participating Actors  | Participant |
 |Goal                  | Add a new mood  |
@@ -141,15 +141,19 @@
            |5.Participant attach his current location |
            |5.Participant confirm what entered |
            |5.System save and upload to server  |
-|Expections|1.Participant did not choose mood
+|Exceptions|1.Participant did not choose mood
            |2.Application lost connection to the server
            |3.System fails to upload to server
-|Related Use Cases||
-|Related User Stories|[US 01.01.01, US 02.01.01, US 02.02.01,02.04.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|[US 01.01.01, US 02.01.01, US 02.02.01,02.04.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
+|Open Issues||
 
 |Use Case #|**7**
-| -------------        |:-------------|
+|:-------------        |:-------------|
 |Use Case Name         | **selectPhoto**|
 |Participating Actors  | Participant, Administrator |
 |Goal                  | Select a photo  |
@@ -167,11 +171,16 @@
            |3.Application lost connection to the server
            |4.System fails to upload to server
            |5.System fails to close local photo library
-|Related Use Cases||
-|Related User Stories|[US 02.02.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|[US 02.02.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
+|Open Issues||
 
 |Use Case #|**8**
-| -------------        |:-------------|
+|:-------------        |:-------------|
 |Use Case Name         | **selectSituation**|
 |Participating Actors  | Participant|
 |Goal                  | Select a social situation  |
@@ -183,11 +192,16 @@
            |5.System save and upload the situation selected  |
 |Expections|3.Application lost connection to the server
            |4.System fails to upload to server
-|Related Use Cases||
-|Related User Stories|[US 02.04.01 ](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|[US 02.04.01 ](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)|
+|Open Issues||
 
 |Use Case #|**9**
-| -------------        |:-------------|
+|:-------------        |:-------------|
 |Use Case Name         | **Login**|
 |Participating Actors  | Participant|
 |Goal                  | Log in Mood+  |
@@ -202,9 +216,13 @@
 |Expections|1.Participant enter a username does not exist then system create a new username and login 
            |2.Application lost connection to the server
            |3.System fails to upload to server
-|Related Use Cases||
-|Related User Stories|[US 03.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories) |
-
+|Qualities||
+|Constraints||
+|Includes||
+|Extends||
+|Related Artifacts||
+|Notes|[US 03.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories) |
+|Open Issues||
 
 |Use Case #|**10**      
 | :------------- |:-------------| 
