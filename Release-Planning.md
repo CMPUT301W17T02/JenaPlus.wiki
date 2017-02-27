@@ -3,8 +3,6 @@
 ## Release Date 
 Monday, 13 March 2017, 4:00 PM 
 
-## Use cases and user stories should be implemented for this part: 
-
 ### Weekly Progress Assignments:
 
 #### Week of 26 February 2017
