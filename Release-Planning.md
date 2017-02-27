@@ -5,51 +5,56 @@ Monday, 13 March 2017, 4:00 PM
 
 ### Weekly Progress Assignments:
 
-#### Week of 26 February 2017
-|Use Case| Group member to Complete
-|:------|:-----
-|Use Case 1 - AddMood* |Carlo
-|Use Case 2 - viewMood|Carrol
-|Use Case 3 - EditMood|Helen, Cecelia
-|Use Case 4 - DeleteMood|Julienne
+#### Week of 26 February 2017*
+|Use Case| Assigned Group member |Date Completed
+|:------|:-----|:-----
+|1 - AddMood** |Carlo |
+|2 - viewMood|Carrol |
+|3 - EditMood|Helen, Cecelia |
+|4 - DeleteMood|Julienne |
+|6 - AddMoodText*** |Carlo |
+|7 - selectPhoto | Helen |
+|8 - selectSituation | Julienne |
+|9 - Login| Carrol
 
-* *AddMood will not yet implement the online/offline syncing behaviour.
+* *Any use cases not completed will be carried over to the next week.
+* **AddMood will not yet implement the online/offline syncing behaviour.
+* ***Will be implemented once AddMood is done
 
-#### Week of 5 March 2017
-|Use Case| Group member to Complete
-|:------|:-----
-|Use Case 9 - Login|
-|Use Case 10 - ViewHistoryMood|
-|Use Case 11 - ViewHistoryRecentFiltered|
-|Use Case 12 - ViewHistoryMoodFiltered  |         
-|Use Case 13 - viewHistoryTextFiltered|
+#### Week of 5 March 2017*
+|Use Case| Assigned Group member|Date Completed
+|:------|:-----|:-----
+|5 - AdminStoreImages| Carrol
+|10 - ViewHistoryMood| Cecelia
+|11 - ViewHistoryRecentFiltered| Helen
+|12 - ViewHistoryMoodFiltered  | Carlo   
+|13 - viewHistoryTextFiltered| Julienne
 
+* *Any use cases not completed will be carried over to the next week.
+* **ElasticSearch will have to be implemented this week
 
 #Project Part 5 -- Final Prototype 
-
 #### Release Date: 
-
 Monday, 3 April 2017, 4:00 PM 
 
-#### Use cases and user stories  should be implemented for this part: ####
+#### Week of 12 March 2017*
+|Use Case| Assigned Group member|Date Completed
+|:------|:-----|:-----
+|14 - followUser|Carlo
+|15 - followPermission|Carrol
+|16 - viewFollowingList  |   Julienne
+|17 - viewFollowingRecentFilteredList|Helen
+|18 - viewFollowingMoodFilteredList |   Cecelia
 
-Use Case 14 - followUser
+* *Any use cases not completed will be carried over to the next week.
 
-Use Case 15 - followPermission
-
-Use Case 16 - viewFollowingList
-        
-Use Case 17 - viewFollowingRecentFilteredList
-
-Use Case 18 - viewFollowingMoodFilteredList
-      
-Use Case 19 - viewFollowingKeyWordFilteredList
-
-Use Case 20 - AttachLocation
-
-Use Case 21 - viewMapPersonalFilteredList
-
-Use Case 22 - viewMapFollowersFilteredList
-      
-Use Case 23 - viewMapEveryParticipant5km
+#### Weeks of 19 March 2017 and 26 March 2017
+|Use Case| Assigned Group member|Date Completed
+|:------|:-----|:-----
+|19 - viewFollowingKeyWordFilteredList|Cecelia
+|20 - AttachLocation|Carlo
+|21 - viewMapPersonalFilteredList| Helen
+|22 - viewMapFollowersFilteredList  | Carrol
+|23 - viewMapEveryParticipant5km|Julienne
                
+* ALL use cases must be completed by the end of the week of 26 March 2017
