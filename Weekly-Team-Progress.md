@@ -10,11 +10,11 @@
 ##Member Contributions
 |Group Member|Contributions
 |:----|:----|:-----
-|Julienne Belardo|UML, Edited MoodListTest tests, created and edited Mood and Participant classes
+|Julienne Belardo|UML, Edited MoodListTest tests, created and edited Mood, MoodList and Participant classes
 |Carrol Jirakul|UML, fixed story board, created and edited AddMoodActivity, created FollowList class and FollowListTest tests, TA feedback concerns (Story board)
 |Carlo Oliva|UML, created MoodListTest and ParticipantTest tests, Edited Mood/Participant/MoodList/MoodIcon classes
 |Helen Zhou|UML, edited MoodListTest tests, TA feedback concerns (Story board/Glossary)
-|Cecelia Xiang|UML, TA Feedback concerns (Use Cases/Release plan, Created the Mood and Participant classes
+|Cecelia Xiang|UML, TA Feedback concerns (Use Cases/Release plan, Created the Mood, MoodList and Participant classes
 
 #Week of 27 February 2017
 ##In-Person Meeting Times
