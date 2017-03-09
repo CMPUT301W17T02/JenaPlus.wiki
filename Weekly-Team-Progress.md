@@ -1,3 +1,19 @@
+#Week of 27 February 2017
+##In-Person Meeting Times
+|Date|Time|Members Present
+|:----|:----|:-----
+|27 February 2017|12:00-16:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
+|5 March 2017|12:00-20:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
+
+##Member Contributions
+|Group Member|Contributions
+|:----|:----|:-----
+|Julienne Belardo|
+|Carrol Jirakul|Created the elastic search controller, Attempting to add the mood to a participant offline. Working on creating the intent testing for adding a participant. Fixed the XML for the AddMood Activity. 
+|Carlo Oliva|Worked on the AddMood Activity, gave some functionality to that View. Implemented the Singleton pattern to our app (May change to implement observable). Implemented a check for internet capabilities in the Welcome Activity Class. Working on the elastic search part to check if a user exists.  
+|Helen Zhou|
+|Cecelia Xiang|
+
 #Week of 20 February 2017
 
 ##In-Person Meetings
@@ -15,19 +31,3 @@
 |Carlo Oliva|UML, created MoodListTest and ParticipantTest tests, Edited Mood/Participant/MoodList/MoodIcon classes
 |Helen Zhou|UML, edited MoodListTest tests, TA feedback concerns (Story board/Glossary)
 |Cecelia Xiang|UML, TA Feedback concerns (Use Cases/Release plan, Created the Mood, MoodList and Participant classes
-
-#Week of 27 February 2017
-##In-Person Meeting Times
-|Date|Time|Members Present
-|:----|:----|:-----
-|27 February 2017|12:00-16:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
-|5 March 2017|12:00-20:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
-
-##Member Contributions
-|Group Member|Contributions
-|:----|:----|:-----
-|Julienne Belardo|
-|Carrol Jirakul|Created the elastic search controller, Attempting to add the mood to a participant offline. Working on creating the intent testing for adding a participant. Fixed the XML for the AddMood Activity. 
-|Carlo Oliva|Worked on the AddMood Activity, gave some functionality to that View. Implemented the Singleton pattern to our app (May change to implement observable). Implemented a check for internet capabilities in the Welcome Activity Class. Working on the elastic search part to check if a user exists.  
-|Helen Zhou|
-|Cecelia Xiang|
