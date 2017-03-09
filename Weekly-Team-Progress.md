@@ -21,13 +21,13 @@
 |Date|Time|Members Present
 |:----|:----|:-----
 |27 February 2017|12:00-16:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
+|5 March 2017|12:00-20:00
 
 ##Member Contributions
 |Group Member|Contributions
 |:----|:----|:-----
 |Julienne Belardo|
-|Carrol Jirakul|
-|Carlo Oliva|
+|Carrol Jirakul|Created the elastic search controller, Attempting to add the mood to a participant offline. Working on creating the intent testing for adding a participant. Fixed the XML for the AddMood Activity. 
+|Carlo Oliva|Worked on the AddMood Activity, gave some functionality to that View. Implemented the Singleton pattern to our app (May change to implement observable). Implemented a check for internet capabilities in the Welcome Activity Class. 
 |Helen Zhou|
 |Cecelia Xiang|
-
