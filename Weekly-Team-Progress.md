@@ -8,7 +8,7 @@
 ##Member Contributions
 |Group Member|Contributions
 |:----|:----|:-----
-|Julienne Belardo|
+|Julienne Belardo| Working on implementing Observable instead of Singleton method. Working on MoodListController.
 |Carrol Jirakul|Created the elastic search controller, Attempting to add the mood to a participant offline. Working on creating the intent testing for adding a participant. Fixed the XML for the AddMood Activity. 
 |Carlo Oliva|Worked on the AddMood Activity, gave some functionality to that View. Implemented the Singleton pattern to our app (May change to implement observable). Implemented a check for internet capabilities in the Welcome Activity Class. Working on the elastic search part to check if a user exists.  
 |Helen Zhou|
