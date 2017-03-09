@@ -21,7 +21,7 @@
 |Date|Time|Members Present
 |:----|:----|:-----
 |27 February 2017|12:00-16:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
-|5 March 2017|12:00-20:00
+|5 March 2017|12:00-20:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
 
 ##Member Contributions
 |Group Member|Contributions
