@@ -15,7 +15,7 @@ Monday, 13 March 2017, 4:00 PM
 |6 - AddMoodText*** |Carlo |
 |7 - selectPhoto | Helen |
 |8 - selectSituation | Julienne |
-|9 - Login| Carrol
+|9 - Login| Carlo|11 March 2017
 
 * *Any use cases not completed will be carried over to the next week.
 * **AddMood will not yet implement the online/offline syncing behaviour.
