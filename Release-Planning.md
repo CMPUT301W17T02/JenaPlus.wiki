@@ -10,7 +10,7 @@ Monday, 13 March 2017, 4:00 PM
 |:------|:-----|:-----
 |1 - AddMood** |Carlo |
 |2 - viewMood|Carrol |
-|3 - EditMood|Helen, Cecelia |
+|3 - EditMood|Cecelia |
 |4 - DeleteMood|Julienne |
 |6 - AddMoodText*** |Carlo |
 |7 - selectPhoto | Helen |
