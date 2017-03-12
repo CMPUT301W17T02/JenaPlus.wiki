@@ -27,7 +27,7 @@ Monday, 13 March 2017, 4:00 PM
 |5 - AdminStoreImages| Carrol
 |10 - ViewHistoryMood| Julienne| 12 March 2017 (need to add exceptions)
 |11 - ViewHistoryRecentFiltered| Helen
-|12 - ViewHistoryMoodFiltered  | Carlo   
+|12 - ViewHistoryMoodFiltered  | Carlo| 12 March 2017 (Need to add exception or text)
 |13 - viewHistoryTextFiltered| Carlo| 12 March 2017 (Need to add exception or text)
 
 * *Any use cases not completed will be carried over to the next week.
