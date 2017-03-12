@@ -25,7 +25,7 @@ Monday, 13 March 2017, 4:00 PM
 |Use Case| Assigned Group member|Date Completed
 |:------|:-----|:-----
 |5 - AdminStoreImages| Carrol
-|10 - ViewHistoryMood| Cecelia
+|10 - ViewHistoryMood| Julienne| 12 March 2017 (need to add exceptions)
 |11 - ViewHistoryRecentFiltered| Helen
 |12 - ViewHistoryMoodFiltered  | Carlo   
 |13 - viewHistoryTextFiltered| Julienne
