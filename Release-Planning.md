@@ -8,12 +8,12 @@ Monday, 13 March 2017, 4:00 PM
 #### Week of 26 February 2017*
 |Use Case| Assigned Group member |Date Completed
 |:------|:-----|:-----
-|1 - AddMood** |Carlo |
-|2 - viewMood|Carrol |
+|1 - AddMood** |Carlo |11 March 2017 (Still have some missing requirements)
+|2 - viewMood|Carlo & Cecelia | 12 March 2017
 |3 - EditMood|Cecelia |
-|4 - DeleteMood|Julienne |
-|6 - AddMoodText*** |Carlo |
-|7 - selectPhoto | Helen |
+|4 - DeleteMood|Julienne |11 March 2017
+|6 - AddMoodText*** |Carlo |11 March 2017
+|7 - selectPhoto | Helen & Carrol |
 |8 - selectSituation | Carlo & Carrol | 9 March 2017
 |9 - Login| Carlo|11 March 2017
 
