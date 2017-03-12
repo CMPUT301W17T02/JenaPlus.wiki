@@ -14,7 +14,7 @@ Monday, 13 March 2017, 4:00 PM
 |4 - DeleteMood|Julienne |
 |6 - AddMoodText*** |Carlo |
 |7 - selectPhoto | Helen |
-|8 - selectSituation | Julienne |
+|8 - selectSituation | Carlo & Carrol | 9 March 2017
 |9 - Login| Carlo|11 March 2017
 
 * *Any use cases not completed will be carried over to the next week.
