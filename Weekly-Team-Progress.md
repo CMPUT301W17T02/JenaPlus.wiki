@@ -1,3 +1,18 @@
+#Week of 6 March 2017
+##In-Person Meeting Times
+|Date|Time|Members Present
+|:----|:----|:-----
+|||
+
+##Member Contributions
+|Group Member|Contributions
+|:----|:----|:-----
+|Julienne Belardo|
+|Carrol Jirakul|
+|Carlo Oliva|
+|Helen Zhou|
+|Cecelia Xiang|
+
 #Week of 27 February 2017
 ##In-Person Meeting Times
 |Date|Time|Members Present
