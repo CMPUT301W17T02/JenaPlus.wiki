@@ -10,7 +10,7 @@ Monday, 13 March 2017, 4:00 PM
 |:------|:-----|:-----
 |1 - AddMood** |Carlo |11 March 2017 (Still have some missing requirements)
 |2 - viewMood|Carlo & Cecelia | 12 March 2017
-|3 - EditMood|Cecelia & Julienne |
+|3 - EditMood|Cecelia & Julienne |12 March 2017
 |4 - DeleteMood|Julienne |11 March 2017
 |6 - AddMoodText*** |Carlo |11 March 2017
 |7 - selectPhoto | Helen & Carrol |
