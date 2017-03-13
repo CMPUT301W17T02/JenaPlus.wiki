@@ -1,10 +1,10 @@
 
 
-Add Mood 
-http://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
-License: https://stackexchange.com/legal/terms-of-service
-	https://www.copyright.gov/legislation/dmca.pdf
-Use of this answer is under compliance with MIT 
+##Add Mood
+*http://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
+*License: https://stackexchange.com/legal/terms-of-service
+*	https://www.copyright.gov/legislation/dmca.pdf
+*Use of this answer is under compliance with MIT 
 
 http://stackoverflow.com/questions/16440863/can-i-get-image-file-width-and-height-from-uri-in-android
 License: https://stackexchange.com/legal/terms-of-service
