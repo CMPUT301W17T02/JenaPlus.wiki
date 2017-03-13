@@ -45,6 +45,7 @@ Monday, 3 April 2017, 4:00 PM
 |16 - viewFollowingList  |   Julienne
 |17 - viewFollowingRecentFilteredList|Helen
 |18 - viewFollowingMoodFilteredList |   Cecelia
+|24 - offlineBehavior |Julienne
 
 * *Any use cases not completed will be carried over to the next week.
 
