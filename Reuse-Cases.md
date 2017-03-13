@@ -1,0 +1,107 @@
+
+
+Add Mood 
+http://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+http://stackoverflow.com/questions/16440863/can-i-get-image-file-width-and-height-from-uri-in-android
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+
+http://javarevisited.blogspot.ca/2015/02/how-to-count-number-of-words-in-string.html
+License: Copyright by Javin Paul 2010-2016
+The blog above is openly available post requires no explicit permission 
+
+
+http://stackoverflow.com/questions/5309190/android-pick-images-from-gallery
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+EditMood
+http://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+http://stackoverflow.com/questions/5309190/android-pick-images-from-gallery
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+http://stackoverflow.com/questions/4427608/android-getting-resource-id-from-string
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+http://javarevisited.blogspot.ca/2015/02/how-to-count-number-of-words-in-string.html
+License: Copyright by Javin Paul 2010-2016
+The blog above is openly available post requires no explicit permission 
+
+
+http://stackoverflow.com/questions/14220554/how-to-serialize-a-third-party-non-serializable-final-class-e-g-googles-latln
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+	
+
+
+
+
+GPStracker
+
+http://stackoverflow.com/questions/36915290/getting-latitude-and-longitude-0-0-in-android-m
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+
+
+UserMoodList
+http://stackoverflow.com/questions/494180/java-how-do-i-check-if-a-date-is-within-a-certain-range
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+ViewMoodActivity
+
+http://stackoverflow.com/questions/3276968/drawable-getresources-getidentifier-problem
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+http://stackoverflow.com/questions/4427608/android-getting-resource-id-from-string
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+
+welcomeActivity
+http://stackoverflow.com/questions/7071578/connectivitymanager-to-verify-internet-connection
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+http://stackoverflow.com/questions/12384064/gson-convert-from-json-to-a-typed-arraylistt 
+License: https://stackexchange.com/legal/terms-of-service
+	https://www.copyright.gov/legislation/dmca.pdf
+Use of this answer is under compliance with MIT 
+
+
+
+
