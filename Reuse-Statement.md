@@ -106,8 +106,8 @@
 * 	https://www.copyright.gov/legislation/dmca.pdf
 * Use of this answer is under compliance with MIT 
 
-##FilterActivityTest
-*http://stackoverflow.com/questions/26118480/how-to-open-navigation-drawer-menu-in-robotium-automation-script-in-android
+**FilterActivityTest**
+* http://stackoverflow.com/questions/26118480/how-to-open-navigation-drawer-menu-in-robotium-automation-script-in-android
 * Author: Ankit
 
 
