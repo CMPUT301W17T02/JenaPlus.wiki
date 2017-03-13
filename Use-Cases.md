@@ -545,3 +545,22 @@
 |Related Artifacts|
 |Notes|[US 06.04.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)
 |Open Issues|  
+
+|Use Case #|**24**            
+| -------------:|:-------------
+| Use Case Name| **offlineBehavior**
+| Participating Actors| Participant (primary)  
+| Goal|While offline, add, edit, or delete a mood event and once there is connectivity, synchronize changes.
+| Trigger|Participant reconnects to the internet.
+|Precondition|The participant has made changes (saved to local disc) to the mood event.
+|Postcondition|On success, changes to any mood events are synchronized once connection is re-established.
+| **Basic Flow**           
+| 1| Participant re-establishes internet connectivity
+| 2| System synchronizes changes made to mood events
+|**Exceptions**
+|Qualities|
+|Constraints|
+|Includes|
+|Related Artifacts|
+|Notes|[US 07.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)
+|Open Issues|  
