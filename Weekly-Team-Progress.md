@@ -2,14 +2,14 @@
 ##In-Person Meeting Times
 |Date|Time|Members Present
 |:----|:----|:-----
-|||
+|13 March 2017|12:00-16:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Cecelia Xiang|
 
 ##Member Contributions
 |Group Member|Contributions
 |:----|:----|:-----
 |Julienne Belardo|
 |Carrol Jirakul|
-|Carlo Oliva|
+|Carlo Oliva| Implemented the singleton method using "FillerCreep", 
 |Helen Zhou|
 |Cecelia Xiang|
 
