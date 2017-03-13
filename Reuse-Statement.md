@@ -1,4 +1,8 @@
-
+##Base Code 
+* Skeleton of the whole app is based on "FillerCreepForAndroid"
+* MVC was referenced from "Filler Creep"
+* Copyright 2013 Abram Hindle
+* Licensed under the Apache License, Version 2.0
 
 ##Add Mood
 
