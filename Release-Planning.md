@@ -33,7 +33,7 @@ Monday, 13 March 2017, 4:00 PM
 * *Any use cases not completed will be carried over to the next week.
 * **ElasticSearch will have to be implemented this week
 
-#Project Part 5 -- Final Prototype 
+# Project Part 5 -- Final Prototype 
 #### Release Date: 
 Monday, 3 April 2017, 4:00 PM 
 
@@ -53,7 +53,7 @@ Monday, 3 April 2017, 4:00 PM
 |Use Case| Assigned Group member|Date Completed
 |:------|:-----|:-----
 |19 - viewFollowingKeyWordFilteredList|Cecelia
-|20 - AttachLocation|Carlo
+|20 - AttachLocation|Carrol|12 March 2017 (Partially implemented)
 |21 - viewMapPersonalFilteredList| Helen
 |22 - viewMapFollowersFilteredList  | Carrol
 |23 - viewMapEveryParticipant5km|Julienne
