@@ -1,46 +1,52 @@
-#Week of 6 March 2017
-##In-Person Meeting Times
+# Week of 6 March 2017
+## In-Person Meeting Times
 |Date|Time|Members Present
 |:----|:----|:-----
+|10 March 2017|13:00-18:00|Julienne Belardo, Carrol Jirakul, Helen Zhou, Cecelia Xiang, Carlo Oliva (from 15:00-18:00)|
 |13 March 2017|12:00-16:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Cecelia Xiang|
 
-##Member Contributions
-|Group Member|Contributions
-|:----|:----|:-----
+* Most of the communication this week was successfully done via a chat group.
+
+## Member Contributions
+
+|Group Member|Contributions  
+|:----|:----
 |Julienne Belardo|
 |Carrol Jirakul|
-|Carlo Oliva| Implemented the singleton method using "FillerCreep", 
+|Carlo Oliva| Implemented the singleton pattern design using "FillerCreep" by Abram Hindle as a template, successfully implemented elastic search to add a participant and to log in, created and implemented viewing a mood, filtering by moods, filtering by text, and filtering by date.  
 |Helen Zhou|
 |Cecelia Xiang|
 
-#Week of 27 February 2017
-##In-Person Meeting Times
+# Week of 27 February 2017
+## In-Person Meeting Times
+
 |Date|Time|Members Present
 |:----|:----|:-----
 |27 February 2017|12:00-16:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
 |5 March 2017|12:00-20:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
 
-##Member Contributions
-|Group Member|Contributions
-|:----|:----|:-----
+## Member Contributions
+
+|Group Member|Contributions  
+|:----|:---- 
 |Julienne Belardo| Working on implementing Observable instead of Singleton method. Working on MoodListController.
 |Carrol Jirakul|Created the elastic search controller, Attempting to add the mood to a participant offline. Working on creating the intent testing for adding a participant. Fixed the XML for the AddMood Activity. 
 |Carlo Oliva|Worked on the AddMood Activity, gave some functionality to that View. Implemented the Singleton pattern to our app (May change to implement observable). Implemented a check for internet capabilities in the Welcome Activity Class. Working on the elastic search part to check if a user exists.  
 |Helen Zhou|Worked on XML, worked on EditMood Activity, ViewMood Activity
 |Cecelia Xiang|Working on AddMoodActivity, MoodPlusActivity. Working on XML.
 
-#Week of 20 February 2017
+# Week of 20 February 2017
 
-##In-Person Meetings
+## In-Person Meetings
 
-|Date|Time|Members Present
+|Date|Time|Members Present  
 |:----|:----|:-----
 |25 February 2017|10:00-17:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
 |26 February 2017|10:20-16:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
 
-##Member Contributions
+## Member Contributions
 |Group Member|Contributions
-|:----|:----|:-----
+|:----|:----
 |Julienne Belardo|UML, Edited MoodListTest tests, created and edited Mood, MoodList and Participant classes
 |Carrol Jirakul|UML, fixed story board, created and edited AddMoodActivity, created FollowList class and FollowListTest tests, TA feedback concerns (Story board)
 |Carlo Oliva|UML, created MoodListTest and ParticipantTest tests, Edited Mood/Participant/MoodList/MoodIcon classes
