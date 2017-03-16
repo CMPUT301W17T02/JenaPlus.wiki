@@ -15,7 +15,7 @@
 |Carrol Jirakul|Implemented MapActivity and GPS tracker, Intent testing, helped on AddMoodActivity and MoodListAdapter, trying to store the image in AddMoodActivity.
 |Carlo Oliva| Implemented the singleton pattern design using "FillerCreep" by Abram Hindle as a template, successfully implemented elastic search to add a participant and to log in, created and implemented viewing a mood, filtering by moods, filtering by text, and filtering by date.  
 |Helen Zhou|
-|Cecelia Xiang|
+|Cecelia Xiang|Worked and completed on the EditMood Activity, worked on ViewMood Activity; worked on XML, create the library license. 
 
 # Week of 27 February 2017
 ## In-Person Meeting Times
