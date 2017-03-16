@@ -1,10 +1,10 @@
-##Base Code 
+# Base Code
 * Skeleton of the whole app is based on "FillerCreepForAndroid"
 * MVC was referenced from "Filler Creep"
 * Copyright 2013 Abram Hindle
 * Licensed under the Apache License, Version 2.0
 
-##Add Mood
+# Add Mood
 
 **Popup menu**
 * http://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
@@ -31,7 +31,7 @@
 * Use of this answer is under compliance with MIT 
 
 
-##EditMood
+# EditMood
 **Popup menu**
 * http://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
 * License: https://stackexchange.com/legal/terms-of-service
@@ -65,7 +65,7 @@
 
 
 
-##GPStracker
+# GPStracker
 **Get specific position**
 * http://stackoverflow.com/questions/36915290/getting-latitude-and-longitude-0-0-in-android-m
 * License: https://stackexchange.com/legal/terms-of-service
@@ -74,7 +74,7 @@
 
 
 
-##UserMoodList
+# UserMoodList
 **Check if date is within a range**
 * http://stackoverflow.com/questions/494180/java-how-do-i-check-if-a-date-is-within-a-certain-range
 * License: https://stackexchange.com/legal/terms-of-service
@@ -82,7 +82,7 @@
 * Use of this answer is under compliance with MIT 
 
 
-##ViewMoodActivity
+# ViewMoodActivity
 **Get image from resources**
 * http://stackoverflow.com/questions/3276968/drawable-getresources-getidentifier-problem
 * License: https://stackexchange.com/legal/terms-of-service
@@ -97,7 +97,7 @@
 
 
 
-##welcomeActivity
+# WelcomeActivity
 **Verify internet connection**
 * http://stackoverflow.com/questions/7071578/connectivitymanager-to-verify-internet-connection
 * License: https://stackexchange.com/legal/terms-of-service
