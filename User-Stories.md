@@ -1,6 +1,6 @@
 # Table of User Stories
 
-|User Story Number||
+|User Story Number| |
 | :---: | :--- |
 |**US 01.01.01**|As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
 |**US 01.02.01**|As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.
