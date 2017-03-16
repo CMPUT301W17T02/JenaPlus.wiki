@@ -1,49 +1,49 @@
 # Date: March 9/17 - Time: 18:25 - 18:43
 
-##Meeting Breakdown:
+## Meeting Breakdown:
 
-###1) Discussion of group contributions throughout the week:
+### 1) Discussion of group contributions throughout the week:
 
 * [Team contributions found here](https://github.com/CMPUT301W17T02/JenaPlus/wiki/Weekly-Team-Progress)
 
-###2) Total hours group met up throughout the week:
+### 2) Total hours group met up throughout the week:
 
 * [Team Hours found here](https://github.com/CMPUT301W17T02/JenaPlus/wiki/Weekly-Team-Progress)
 
-###3) Major method of communication:
+### 3) Major method of communication:
 
 	- Facebook Group/Chat
 
-###4) Other miscellaneous details:
+### 4) Other miscellaneous details:
 
 	- Discussed design patterns to be used, discussed methods of uploading the image for the Mood Event, Locations and Map behavior, need for UI testing, Command Pattern for Offline Behavior, addressed concerns for reshuffling use cases, and discussed need for Wow Feature.
 
 
 # Date: March 2/17 - Time: 19:32 - 19:50
 
-##Meeting Breakdown:
+## Meeting Breakdown:
 
-###1) Discussion of group contributions throughout the week:
+### 1) Discussion of group contributions throughout the week:
 
 * [Team contributions found here](https://github.com/CMPUT301W17T02/JenaPlus/wiki/Weekly-Team-Progress)
 
-###2) Total hours group met up throughout the week:
+### 2) Total hours group met up throughout the week:
 
 * [Team Hours found here](https://github.com/CMPUT301W17T02/JenaPlus/wiki/Weekly-Team-Progress)
 
-###3) Major method of communication:
+### 3) Major method of communication:
 
 	- Facebook Group/Chat
 
-###4) Other miscellaneous details:
+### 4) Other miscellaneous details:
 
 	- Talked about assigning use cases, meeting more frequently, doing work individually and implementing elastic search.
 
 # Date: February 16/17 - Time: 18:55 - 19:11
 
-##Meeting Breakdown:
+## Meeting Breakdown:
 
-###1) Discussion of group contributions throughout the week:
+### 1) Discussion of group contributions throughout the week:
 	
 	- Carlo Oliva:
 		1) 2 screens of the User Interface
@@ -69,14 +69,14 @@
 		2) 1 1/2 screens of the User Interface
 		3) Contributed to design of the app.
 
-###2) Total hours group met up throughout the week:
+### 2) Total hours group met up throughout the week:
 
 	- Met on Tuesday February 13, 17 for approximately 4 hours
 
-###3) Major method of communication:
+### 3) Major method of communication:
 
 	- Facebook Group/Chat
 
-###4) Other miscellaneous details:
+### 4) Other miscellaneous details:
 
 	- Talked about Glossary, Use Cases, and Release planning.
