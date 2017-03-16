@@ -12,7 +12,7 @@
 |Group Member|Contributions  
 |:----|:----
 |Julienne Belardo|Implemented and debugged the login activity, completed the "Delete Mood" use case, Worked on the Edit Mood Activity, Added functionality to the main moodPlus controller, Updated and completed the UML Diagram. Implemented the reverse chronological order of moods. 
-|Carrol Jirakul|
+|Carrol Jirakul|Implemented MapActivity and GPS tracker, Intent testing, helped on AddMoodActivity and MoodListAdapter, trying to store the image in AddMoodActivity
 |Carlo Oliva| Implemented the singleton pattern design using "FillerCreep" by Abram Hindle as a template, successfully implemented elastic search to add a participant and to log in, created and implemented viewing a mood, filtering by moods, filtering by text, and filtering by date.  
 |Helen Zhou|
 |Cecelia Xiang|
