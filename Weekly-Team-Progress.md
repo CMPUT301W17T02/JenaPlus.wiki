@@ -12,7 +12,7 @@
 |:----|:----
 |Julienne Belardo|
 |Carrol Jirakul| Worked on view location for each mood list, editing view interface |
-|Carlo Oliva| Worked on following Activity |
+|Carlo Oliva| Worked on following Activity and working on getting following to work and update in elasticsearch. |
 |Helen Zhou|
 |Cecelia Xiang|
 
