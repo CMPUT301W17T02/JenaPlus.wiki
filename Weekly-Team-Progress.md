@@ -11,8 +11,8 @@
 |Group Member|Contributions  
 |:----|:----
 |Julienne Belardo|
-|Carrol Jirakul|Enable to view location for each mood list, editing view interface |
-|Carlo Oliva| 
+|Carrol Jirakul| Worked on view location for each mood list, editing view interface |
+|Carlo Oliva| Worked on following Activity |
 |Helen Zhou|
 |Cecelia Xiang|
 
