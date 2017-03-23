@@ -2,7 +2,7 @@
 ## In-Person Meeting Times
 |Date|Time|Members Present
 |:----|:----|:-----
-|||
+| | |
 
 * Most of the communication this week was successfully done via a chat group.
 
