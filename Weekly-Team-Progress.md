@@ -11,7 +11,7 @@
 |Group Member|Contributions  
 |:----|:----
 |Julienne Belardo|
-|Carrol Jirakul|
+|Carrol Jirakul|Enable to view location for each mood list, editing view interface |
 |Carlo Oliva| 
 |Helen Zhou|
 |Cecelia Xiang|
