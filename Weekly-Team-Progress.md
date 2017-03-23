@@ -1,3 +1,21 @@
+# Week of 13 March 2017
+## In-Person Meeting Times
+|Date|Time|Members Present
+|:----|:----|:-----
+|||
+
+* Most of the communication this week was successfully done via a chat group.
+
+## Member Contributions
+
+|Group Member|Contributions  
+|:----|:----
+|Julienne Belardo|
+|Carrol Jirakul|
+|Carlo Oliva| 
+|Helen Zhou|
+|Cecelia Xiang|
+
 # Week of 6 March 2017
 ## In-Person Meeting Times
 |Date|Time|Members Present
