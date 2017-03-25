@@ -1,3 +1,24 @@
+# Date: March 23/17 - Time: 19:20 - 19:35
+
+## Meeting Breakdown:
+
+### 1) Discussion of group contributions throughout the week:
+
+* [Team contributions found here](https://github.com/CMPUT301W17T02/JenaPlus/wiki/Weekly-Team-Progress)
+
+### 2) Total hours group met up throughout the week:
+
+* [Team Hours found here](https://github.com/CMPUT301W17T02/JenaPlus/wiki/Weekly-Team-Progress)
+
+### 3) Major method of communication:
+
+	- Facebook Group/Chat
+
+### 4) Other miscellaneous details:
+
+	- Discussed offline command pattern, WOW feature approval, image storage, demo information. 
+
+
 # Date: March 9/17 - Time: 18:25 - 18:43
 
 ## Meeting Breakdown:
