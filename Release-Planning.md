@@ -25,10 +25,10 @@ Monday, 13 March 2017, 4:00 PM
 |Use Case| Assigned Group member|Date Completed
 |:------|:-----|:-----
 |5 - AdminStoreImages| Carrol
-|10 - ViewHistoryMood| Julienne| 12 March 2017 (need to add exceptions for empty)
-|11 - ViewHistoryRecentFiltered| Carlo | 12 March 2017(Need to add exception or text for empty)
-|12 - ViewHistoryMoodFiltered  | Carlo| 12 March 2017 (Need to add exception or text for empty)
-|13 - viewHistoryTextFiltered| Carlo| 12 March 2017 (Need to add exception or text for empty)
+|10 - ViewHistoryMood| Julienne| 12 March 2017 (need to add exceptions for empty) 
+|11 - ViewHistoryRecentFiltered| Carlo | 12 March 2017(Need to add exception or text for empty)/ 25 March 2017 (Fully Completed)
+|12 - ViewHistoryMoodFiltered  | Carlo| 12 March 2017 (Need to add exception or text for empty)/ 25 March 2017 (Fully Completed)
+|13 - viewHistoryTextFiltered| Carlo| 12 March 2017 (Need to add exception or text for empty)/ 25 March 2017 (Fully Completed)
 
 * *Any use cases not completed will be carried over to the next week.
 * **ElasticSearch will have to be implemented this week
@@ -40,8 +40,8 @@ Monday, 3 April 2017, 4:00 PM
 #### Week of 12 March 2017*
 |Use Case| Assigned Group member|Date Completed
 |:------|:-----|:-----
-|14 - followUser|Carlo
-|15 - followPermission|Carrol
+|14 - followUser|Carlo | 25 March 2017 
+|15 - followPermission|Carlo |25 March 2017 (Partially implemented)
 |16 - viewFollowingList  |   Julienne
 |17 - viewFollowingRecentFilteredList|Helen
 |18 - viewFollowingMoodFilteredList |   Cecelia
