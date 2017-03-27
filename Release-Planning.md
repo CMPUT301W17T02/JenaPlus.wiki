@@ -44,7 +44,7 @@ Monday, 3 April 2017, 4:00 PM
 |15 - followPermission|Carlo |25 March 2017 (Partially implemented)/ 25 March 2017 (Fully completed)
 |16 - viewFollowingList  |Julienne & Carlo  | 25 March 2017 
 |17 - viewFollowingRecentFilteredList|Carlo| 26 March 2017
-|18 - viewFollowingMoodFilteredList |   Cecelia
+|18 - viewFollowingMoodFilteredList | Carlo | 26 March 2017
 |24 - offlineBehavior |Julienne
 
 * *Any use cases not completed will be carried over to the next week.
