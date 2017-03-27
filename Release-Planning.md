@@ -52,7 +52,7 @@ Monday, 3 April 2017, 4:00 PM
 #### Weeks of 19 March 2017 and 26 March 2017
 |Use Case| Assigned Group member|Date Completed
 |:------|:-----|:-----
-|19 - viewFollowingKeyWordFilteredList|Cecelia
+|19 - viewFollowingKeyWordFilteredList|Carlo | 26 March 2017
 |20 - AttachLocation|Carrol |12 March 2017 (Partially implemented)/ 19 March 2017 Completed
 |21 - viewMapPersonalFilteredList| Helen
 |22 - viewMapFollowersFilteredList  | Carrol
