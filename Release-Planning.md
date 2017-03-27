@@ -42,7 +42,7 @@ Monday, 3 April 2017, 4:00 PM
 |:------|:-----|:-----
 |14 - followUser|Carlo | 25 March 2017 
 |15 - followPermission|Carlo |25 March 2017 (Partially implemented)/ 25 March 2017 (Fully completed)
-|16 - viewFollowingList  |Julienne & Carlo  | 25 March 2017 
+|16 - viewFollowingList  |Carrol & Julienne & Carlo  | 25 March 2017 
 |17 - viewFollowingRecentFilteredList|Carlo| 26 March 2017
 |18 - viewFollowingMoodFilteredList | Carlo | 26 March 2017
 |24 - offlineBehavior |Julienne
