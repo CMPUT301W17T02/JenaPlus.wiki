@@ -54,8 +54,8 @@ Monday, 3 April 2017, 4:00 PM
 |:------|:-----|:-----
 |19 - viewFollowingKeyWordFilteredList|Carlo | 26 March 2017
 |20 - AttachLocation|Carrol |12 March 2017 (Partially implemented)/ 19 March 2017 Completed
-|21 - viewMapPersonalFilteredList| Helen
-|22 - viewMapFollowersFilteredList  | Carrol
-|23 - viewMapEveryParticipant5km|Julienne
+|21 - viewMapPersonalFilteredList| Carrol | 29 March 2017
+|22 - viewMapFollowersFilteredList  | Carrol| 29 March 2017
+|23 - viewMapEveryParticipant5km| Carrol | 29 March 2017
                
 * ALL use cases must be completed by the end of the week of 26 March 2017
