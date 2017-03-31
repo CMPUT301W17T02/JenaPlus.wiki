@@ -540,10 +540,10 @@
 | Trigger|Participant chooses the filter option
 |Precondition|Participant must have internet connectivity
 |Postcondition|On success, map of participants who are 5 km of current location displayed
-| **Basic Flow**           
+| **Basic Flow**||           
 | 1| Participant chooses who's near me option
 | 2| System displays visual of map of participants (showing most recent emotional state) who are 5 km of current location
-|**Exceptions**
+|**Exceptions**||
 |1| If don't have internet connectivity
 |1.1| Display error message
 |1.2| Proceed without without showing map
@@ -572,3 +572,24 @@
 |Related Artifacts|
 |Notes|[US 07.01.01](https://github.com/CMPUT301W17T02/JenaPlus/wiki/User-Stories)
 |Open Issues|  
+
+|Use Case #|**24**            
+| -------------:|:-------------
+| Use Case Name| **displayStatistics**
+| Participating Actors| Participant (primary)  
+| Goal|View different graphs of the mood event data
+| Trigger|Participant selects Statistics option
+|Precondition|The participant has mood events entered in their mood history list.
+|Postcondition|On success, display mood event data as graphs.
+| **Basic Flow**           
+| 1| Participant chooses Stastics option 
+| 2| System displays graph of participant's mood event data
+|**Exceptions**
+| 1 | The Participant's mood history list is empty |
+| 1.1 | System displays message that there are no Mood Events to display |
+|Qualities|
+|Constraints|
+|Includes|
+|Related Artifacts|
+|Notes|Mood +'s Wow Factor/ extra functionality.
+|Open Issues|
