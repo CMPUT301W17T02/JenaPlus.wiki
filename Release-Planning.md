@@ -57,6 +57,6 @@ Monday, 3 April 2017, 4:00 PM
 |21 - viewMapPersonalFilteredList| Carrol | 29 March 2017
 |22 - viewMapFollowersFilteredList  | Carrol| 29 March 2017
 |23 - viewMapEveryParticipant5km| Carrol | 29 March 2017
-|25 - displayStatistics| |
+|25 - displayStatistics| Cecilia |
                
 * ALL use cases must be completed by the end of the week of 26 March 2017
