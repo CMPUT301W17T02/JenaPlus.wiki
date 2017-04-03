@@ -1,3 +1,20 @@
+# Finished Product: 
+## Release Date Monday, 3 April 2017, 4:00 PM 
+
+* All use cases were completed by 1 April 2017. 
+
+## Future Plans
+
+* Implement a password to a user of the app. 
+* Blocking a user. 
+* Take the most common mood of the week and popup motivational quotes.
+* Add more graphical representations of the user moods. 
+
+
+***
+
+***
+
 # Project Part 4 -- Half-Way Prototype
 
 ## Release Date 
