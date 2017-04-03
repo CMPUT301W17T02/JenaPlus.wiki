@@ -162,7 +162,7 @@
 
 # Connectivity.dispaly folder and Presentation.base folder
 ### Crouton Style, NetworkCrouton displayer, Network status displayer, Novada Crouton, and Merlin Activity
-**These classes are originally implemented by Novoda merlin: 
+**These classes are originally implemented by Novoda merlin:**
  * https://github.com/novoda/merlin
  * Some small changes has been made to meet our own needs.
  * Licensed under the Apache License, Version 2.0
