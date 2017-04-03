@@ -14,8 +14,6 @@
 
 ***
 
-***
-
 # Project Part 4 -- Half-Way Prototype
 
 ## Release Date 
