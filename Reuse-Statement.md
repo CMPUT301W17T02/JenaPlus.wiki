@@ -147,3 +147,30 @@
 * http://abhiandroid.com/ui/searchview
 * © Abhi Android
 * Use of this answer is under compliance with MIT
+
+# MoodPlusActivity
+**Merlin a third-party library for connectivity checking**
+* https://github.com/novoda/merlin
+* Licensed under the Apache License, Version 2.0
+* © Novoda Merlin
+
+# MoodListViewActivity
+**Merlin a third-party library for connectivity checking**
+* https://github.com/novoda/merlin
+* Licensed under the Apache License, Version 2.0
+* © Novoda Merlin
+
+# Connectivity.dispaly folder and Presentation.base folder
+### Crouton Style, NetworkCrouton displayer, Network status displayer, Novada Crouton, and Merlin Activity
+**These classes are originally implemented by Novoda merlin: 
+ * https://github.com/novoda/merlin
+ * Some small changes has been made to meet our own needs.
+ * Licensed under the Apache License, Version 2.0
+ * © Novoda Merlin
+
+### Novada Crouton
+**keyboardsurfer Crouton, a third party to display crouton**
+**https://github.com/keyboardsurfer/Crouton**
+* Licensed under the Apache License, Version 2.0
+ * © Ben Weiss
+
