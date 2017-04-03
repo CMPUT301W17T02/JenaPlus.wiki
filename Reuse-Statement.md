@@ -174,3 +174,15 @@
  * Licensed under the Apache License, Version 2.0
  * © Ben Weiss
 
+# GraphActivity(Bar Chart)
+**MPAndroidChart, a third party to display statistics**
+ * https://github.com/PhilJay/MPAndroidChart
+ * Licensed under the Apache License, Version 2.0
+ * © Philipp Jahoda
+
+# StatsActivity(Pie Chart)
+**MPAndroidChart, a third party to display statistics**
+ * https://github.com/PhilJay/MPAndroidChart
+ * Licensed under the Apache License, Version 2.0
+ * © Philipp Jahoda
+
