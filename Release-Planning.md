@@ -7,6 +7,7 @@
 
 * Implement a password to a user of the app. 
 * Blocking a user. 
+* Comment or like a persons mood event.
 * Take the most common mood of the week and popup motivational quotes.
 * Add more graphical representations of the user moods. 
 
