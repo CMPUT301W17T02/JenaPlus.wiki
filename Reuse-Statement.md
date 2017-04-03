@@ -24,10 +24,13 @@
 * License: Copyright by Javin Paul 2010-2016
 * The blog above is openly available post requires no explicit permission 
 
-**Pick images from gallery**
-* http://stackoverflow.com/questions/5309190/android-pick-images-from-gallery
-* License: https://stackexchange.com/legal/terms-of-service
-* 	https://www.copyright.gov/legislation/dmca.pdf
+**Saving Image to device's storage**
+* http://www.e-nature.ch/tech/saving-loading-bitmaps-to-the-android-device-storage-internal-external/
+* © 2017 E-Nature's Android & Unity 3D Tutorials. 
+* Use of this answer is under compliance with MIT 
+
+**Converting bitmap to string for storing in Elasticsearch**
+* http://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa
 * Use of this answer is under compliance with MIT 
 
 
@@ -131,4 +134,8 @@
 * Author: Daniel Nugent
 * Use of this answer is under compliance with MIT
 
-
+# FollowActivity
+**Searchview**
+* http://abhiandroid.com/ui/searchview
+* © Abhi Android
+* Use of this answer is under compliance with MIT
