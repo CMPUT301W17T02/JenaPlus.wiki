@@ -1,6 +1,7 @@
 # Jest Droid
-github: https://github.com/searchbox-io/Jest/tree/master/jest-droid
-Lisence: https://github.com/searchbox-io/Jest/tree/master/jest-droid
+Github: https://github.com/searchbox-io/Jest/tree/master/jest-droid
+
+Licence: https://github.com/searchbox-io/Jest/tree/master/jest-droid
 ```
 Copyright 2013 www.searchly.com
 
@@ -12,7 +13,8 @@ Unless required by applicable law or agreed to in writing, software distributed 
 ```
 
 # Junit 
-github: https://github.com/junit-team
+Github: https://github.com/junit-team
+
 License: https://github.com/junit-team/junit4/blob/master/LICENSE-junit.txt
 ```
 JUnit
@@ -27,6 +29,7 @@ CONSTITUTES RECIPIENT'S ACCEPTANCE OF THIS AGREEMENT.
 
 # Google Service Maps
 Github: https://github.com/googlemaps/google-maps-services-java
+
 License: https://raw.githubusercontent.com/googlemaps/google-maps-services-java/master/LICENSE
 ```
 Apache License
@@ -49,6 +52,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
 
 # Google Places
 Github: https://github.com/qpowell/google_places
+
 License: https://raw.githubusercontent.com/qpowell/google_places/master/LICENSE.txt
 ```
 The MIT License (MIT)
@@ -75,6 +79,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 # Robotium-Solo
 Github: https://github.com/RobotiumTech/robotium
+
 Licence: https://github.com/RobotiumTech/robotium/blob/master/LICENSE
 ```
 Apache License
@@ -84,6 +89,7 @@ http://www.apache.org/licenses/
 
 # hdodenhof - CircleImageView
 Github: https://github.com/hdodenhof/CircleImageView
+
 Licence: https://github.com/hdodenhof/CircleImageView/blob/master/LICENSE.txt
 ```
 Copyright 2014 - 2017 Henning Dodenhof
@@ -116,6 +122,7 @@ Emoji One images provided free by Emoji One.
 
 # Material Icons
 Github: https://github.com/google/material-design-icons
+
 Licence: https://github.com/google/material-design-icons/blob/master/LICENSE
 ```
 Copyright 2004 Apache License 2.0
