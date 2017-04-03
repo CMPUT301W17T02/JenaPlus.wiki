@@ -26,7 +26,7 @@ Monday, 13 March 2017, 4:00 PM
 #### Week of 26 February 2017*
 |Use Case| Assigned Group member |Date Completed
 |:------|:-----|:-----
-|1 - AddMood** |Carlo |11 March 2017 (Still have some missing requirements)
+|1 - AddMood** |Carlo |11 March 2017 (Still have some missing requirements)/1 April 2017 (Fully completed)
 |2 - viewMood|Carlo & Cecelia | 12 March 2017
 |3 - EditMood|Cecelia & Julienne |12 March 2017
 |4 - DeleteMood|Julienne |11 March 2017
@@ -43,7 +43,7 @@ Monday, 13 March 2017, 4:00 PM
 |Use Case| Assigned Group member|Date Completed
 |:------|:-----|:-----
 |5 - AdminStoreImages| Carrol| 28 March 2017
-|10 - ViewHistoryMood| Julienne| 12 March 2017 (need to add exceptions for empty) 
+|10 - ViewHistoryMood| Julienne| 12 March 2017
 |11 - ViewHistoryRecentFiltered| Carlo | 12 March 2017(Need to add exception or text for empty)/ 25 March 2017 (Fully Completed)
 |12 - ViewHistoryMoodFiltered  | Carlo| 12 March 2017 (Need to add exception or text for empty)/ 25 March 2017 (Fully Completed)
 |13 - viewHistoryTextFiltered| Carlo| 12 March 2017 (Need to add exception or text for empty)/ 25 March 2017 (Fully Completed)
@@ -71,7 +71,7 @@ Monday, 3 April 2017, 4:00 PM
 |Use Case| Assigned Group member|Date Completed
 |:------|:-----|:-----
 |19 - viewFollowingKeyWordFilteredList|Carlo | 26 March 2017
-|20 - AttachLocation|Carrol |12 March 2017 (Partially implemented)/ 19 March 2017 Completed
+|20 - AttachLocation|Carrol |12 March 2017 (Partially implemented)/ 19 March 2017 (Fully Completed)
 |21 - viewMapPersonalFilteredList| Carrol | 29 March 2017
 |22 - viewMapFollowersFilteredList  | Carrol| 29 March 2017
 |23 - viewMapEveryParticipant5km| Carrol | 29 March 2017
