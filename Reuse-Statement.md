@@ -33,6 +33,11 @@
 * http://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa
 * Use of this answer is under compliance with MIT 
 
+**Merlin a third-party library for connectivity checking**
+* https://github.com/novoda/merlin
+* Licensed under the Apache License, Version 2.0
+* © Novoda Merlin
+
 
 # EditMood
 **Popup menu**
@@ -63,9 +68,12 @@
 * License: https://stackexchange.com/legal/terms-of-service
 * 	https://www.copyright.gov/legislation/dmca.pdf
 * Use of this answer is under compliance with MIT 
+
+**Merlin a third-party library for connectivity checking**
+* https://github.com/novoda/merlin
+* Licensed under the Apache License, Version 2.0
+* © Novoda Merlin
 	
-
-
 
 
 # GPStracker
