@@ -66,7 +66,7 @@
 
 
 # GPStracker
-**Get specific position**
+**Get current location position**
 * http://stackoverflow.com/questions/36915290/getting-latitude-and-longitude-0-0-in-android-m
 * License: https://stackexchange.com/legal/terms-of-service
 * 	https://www.copyright.gov/legislation/dmca.pdf
@@ -95,6 +95,10 @@
 * 	https://www.copyright.gov/legislation/dmca.pdf
 * Use of this answer is under compliance with MIT 
 
+**Convert String to BitMap**
+* http://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa
+* Use of this answer is under compliance with MIT 
+
 
 
 # WelcomeActivity
@@ -114,5 +118,17 @@
 * http://stackoverflow.com/questions/26118480/how-to-open-navigation-drawer-menu-in-robotium-automation-script-in-android
 * Author: Ankit
 
+# MarkerActivity
+**Create and resize marker**
+* http://stackoverflow.com/questions/35718103/how-to-specify-the-size-of-the-icon-on-the-marker-in-google-maps-v2-android
+* Author: Learner
+* License: https://stackexchange.com/legal/terms-of-service
+* 	https://www.copyright.gov/legislation/dmca.pdf
+* Use of this answer is under compliance with MIT 
+
+**Passing LatLng Intent**
+* http://stackoverflow.com/questions/30106507/pass-longitude-and-latitude-with-intent-to-another-class
+* Author: Daniel Nugent
+* Use of this answer is under compliance with MIT
 
 
