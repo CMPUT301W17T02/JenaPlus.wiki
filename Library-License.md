@@ -101,7 +101,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-# Microsoft Emoji
+# Mood Icons
 ```
 All emoji names are official character and/or CLDR names and code points, 
 listed as part of the Unicode Standard. Additional descriptions are copyright © Emojipedia.
