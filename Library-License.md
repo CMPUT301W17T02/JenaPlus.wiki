@@ -80,7 +80,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 # Robotium-Solo
 Github: https://github.com/RobotiumTech/robotium
 
-Licence: https://github.com/RobotiumTech/robotium/blob/master/LICENSE
+License: https://github.com/RobotiumTech/robotium/blob/master/LICENSE
 ```
 Apache License
 Version 2.0, January 2004
@@ -90,7 +90,7 @@ http://www.apache.org/licenses/
 # hdodenhof - CircleImageView
 Github: https://github.com/hdodenhof/CircleImageView
 
-Licence: https://github.com/hdodenhof/CircleImageView/blob/master/LICENSE.txt
+License: https://github.com/hdodenhof/CircleImageView/blob/master/LICENSE.txt
 ```
 Copyright 2014 - 2017 Henning Dodenhof
 
@@ -123,7 +123,7 @@ Emoji One images provided free by Emoji One.
 # Material Icons
 Github: https://github.com/google/material-design-icons
 
-Licence: https://github.com/google/material-design-icons/blob/master/LICENSE
+License: https://github.com/google/material-design-icons/blob/master/LICENSE
 ```
 Copyright 2004 Apache License 2.0
 
@@ -140,3 +140,60 @@ Copyright 2004 Apache License 2.0
    limitations under the License.
 
 ```
+
+# Merlin
+Github: https://github.com/novoda/merlin
+
+License: https://github.com/novoda/merlin/blob/master/LICENSE.txt
+```
+     Copyright 2014 Novoda Ltd
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+```
+
+# MPAndroidChart
+Github: https://github.com/PhilJay/MPAndroidChart
+
+License: 
+```
+Copyright 2016 Philipp Jahoda
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+```
+
+# keyboardsurfer
+Github: https://github.com/keyboardsurfer/Crouton
+
+License: https://github.com/keyboardsurfer/Crouton/blob/master/LICENSE
+```
+Copyright 2004 Apache License 2.0
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+```
+
+
+
