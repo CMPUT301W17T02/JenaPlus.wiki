@@ -170,7 +170,7 @@
 
 ### Novada Crouton
 **keyboardsurfer Crouton, a third party to display crouton**
-**https://github.com/keyboardsurfer/Crouton**
-* Licensed under the Apache License, Version 2.0
+ * https://github.com/keyboardsurfer/Crouton
+ * Licensed under the Apache License, Version 2.0
  * © Ben Weiss
 
