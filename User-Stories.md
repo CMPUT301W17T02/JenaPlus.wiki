@@ -28,4 +28,4 @@
 |**US 06.03.01**|As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).
 |**US 06.04.01**|As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.
 |**US 07.01.01**|As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.
-|**US 08.01.01**|As a participant, I want to view the statistics of all my mood events and my moods from the last seven days.
+|**"Wow" Factor**|As a participant, I want to view the statistics of all my mood events and my moods from the last seven days.
