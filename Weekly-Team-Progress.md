@@ -1,8 +1,28 @@
+# Weeks of 20 March 2017 and 27 March 2017
+## In-Person Meeting Times
+|Date|Time|Members Present
+|:----|:----|:-----
+|1 April 2017|12:00-22:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
+|2 April 2017|11:00-21:00|Julienne Belardo, Carrol Jirakul, Carlo Oliva, Helen Zhou, Cecelia Xiang
+
+* Most of the communication this week was successfully done via a chat group.
+
+## Member Contributions
+
+|Group Member|Contributions  
+|:----|:----
+|Julienne Belardo| Implemented offline activity. Updated UML. 
+|Carrol Jirakul| Made a lot list adapters. Updated UML. Implemented all location functionalities. Implemented all photo functionalities. General code cleanup. |
+|Carlo Oliva| Implemented all filters. Implemented follower following logic. General all around help. Directed and edited advertisement. Implemented search for user. Refactored Participant model class. Created more intent and JUnit tests. |
+|Helen Zhou| Addressed TA feedback. UML update. UI update.
+|Cecelia Xiang| Implemented offline activity. Implemented all graph (wow factor) functionalities. Created javadoc and comments for all classes. Implemented new server. |
+
+
 # Week of 13 March 2017
 ## In-Person Meeting Times
 |Date|Time|Members Present
 |:----|:----|:-----
-| | |
+
 
 * Most of the communication this week was successfully done via a chat group.
 
