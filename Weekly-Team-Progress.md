@@ -13,7 +13,7 @@
 |Julienne Belardo|Discussed offline behaviour, following and follower list, compressed photo.
 |Carrol Jirakul| Worked on view location for each mood list, editing view interface |
 |Carlo Oliva| Worked on following Activity and working on getting following to work and update in elasticsearch. |
-|Helen Zhou|
+|Helen Zhou| Helped editing AddMoodActivity xml
 |Cecelia Xiang|Discussed offline behaviour, following and follower list, compressed photo.
 
 # Week of 6 March 2017
