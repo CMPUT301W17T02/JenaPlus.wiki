@@ -75,7 +75,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 # Robotium-Solo
 Github: https://github.com/RobotiumTech/robotium
-Lisence: https://github.com/RobotiumTech/robotium/blob/master/LICENSE
+Licence: https://github.com/RobotiumTech/robotium/blob/master/LICENSE
 ```
 Apache License
 Version 2.0, January 2004
@@ -84,7 +84,7 @@ http://www.apache.org/licenses/
 
 # hdodenhof - CircleImageView
 Github: https://github.com/hdodenhof/CircleImageView
-Lisence: https://github.com/hdodenhof/CircleImageView/blob/master/LICENSE.txt
+Licence: https://github.com/hdodenhof/CircleImageView/blob/master/LICENSE.txt
 ```
 Copyright 2014 - 2017 Henning Dodenhof
 
@@ -101,4 +101,15 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
+# Microsoft Emoji
+```
+All emoji names are official character and/or CLDR names and code points, 
+listed as part of the Unicode Standard. Additional descriptions are copyright © Emojipedia.
+Emoji character artwork and copyright belong to their respective font creators.
 
+Emojipedia® is a registered trademark of Emojipedia Pty Ltd; 
+Apple® is a registered trademark of Apple Inc; Microsoft® and Windows® are registered 
+trademarks of Microsoft Corporation; Google® and Android™ are registered trademarks or 
+trademarks of Google Inc in the United States and/or other countries. 
+Emoji One images provided free by Emoji One.
+```
